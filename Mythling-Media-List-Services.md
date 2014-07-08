@@ -1,0 +1,1 @@
+Comparison of Mythling Media List Services versus the MythTV [Services API](http://www.mythtv.org/wiki/Services_API).
