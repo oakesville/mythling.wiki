@@ -1,0 +1,1 @@
+When you're ready to access your MythTV content on the go, you'll want to set up external network access according to the steps outlined here.
