@@ -16,9 +16,14 @@ you avoid the overhead of encrypting all HTTP traffic.
 The steps for setting up digest authentication and proxying are as follows:
 
 1. Install Apache according to the instructions for your distribution.
-   - Typically the To set up digest authentication you first need to 
-
-```
+2. Add a user in the httpd-passwords file:
+   - If the httpd-passwords file already exists:
+   `htdigest /etc/httpd/conf/httpd-passwords <user> <password>`
+   - Otherwise: 
+   `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
+3. Edit /etc/httpd/conf/httpd.conf to include a section like the following for
+digest authentication:
+-```
 <Directory "/var/www/html">
   Order          deny,allow
   Allow          from 192.168.0
