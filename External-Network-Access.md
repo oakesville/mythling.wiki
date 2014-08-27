@@ -22,18 +22,18 @@ The steps for setting up digest authentication and proxying are as follows:
    - Otherwise:<br/>
    `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
 3. Specify digest authentication in Apache:
-   - Edit /etc/httpd/conf/httpd.conf to include a section like the following:
-    ```
-    <Directory "/var/www/html">
-      Order          deny,allow
-      Allow          from 192.168.0
-      AuthType       Digest
-      AuthName       "MythTV"
-      AuthUserFile   /etc/httpd/conf/httpd-passwords
-      Require        valid-user
-      AllowOverride None
-    </Directory>
-    ```
+   - Edit /etc/httpd/conf/httpd.conf to include a section like the following:<br/>
+     ```
+     <Directory "/var/www/html">
+       Order          deny,allow
+       Allow          from 192.168.0
+       AuthType       Digest
+       AuthName       "MythTV"
+       AuthUserFile   /etc/httpd/conf/httpd-passwords
+       Require        valid-user
+       AllowOverride None
+     </Directory>
+     ```
 
 ###SSH Tunneling
 SSH Tunneling is another option for allowing Mythling to connect to the 
