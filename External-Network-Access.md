@@ -17,25 +17,23 @@ The steps for setting up digest authentication and proxying are as follows:
 
 1. Install Apache according to the instructions for your distribution.
 2. Add a user in the httpd-passwords file:
-   - If the httpd-passwords file already exists:
-   
+   - If the httpd-passwords file already exists:<br/>
    `htdigest /etc/httpd/conf/httpd-passwords <user> <password>`
-   - Otherwise:
-    
+   - Otherwise:<br/>
    `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
 3. Specify digest authentication in Apache:
    - Edit /etc/httpd/conf/httpd.conf to include a section like the following:
-     ```
-     <Directory "/var/www/html">
-       Order          deny,allow
-       Allow          from 192.168.0
-       AuthType       Digest
-       AuthName       "MythTV"
-       AuthUserFile   /etc/httpd/conf/httpd-passwords
-       Require        valid-user
-       AllowOverride None
-     </Directory>
-     ```
+    ```
+    <Directory "/var/www/html">
+      Order          deny,allow
+      Allow          from 192.168.0
+      AuthType       Digest
+      AuthName       "MythTV"
+      AuthUserFile   /etc/httpd/conf/httpd-passwords
+      Require        valid-user
+      AllowOverride None
+    </Directory>
+    ```
 
 ###SSH Tunneling
 SSH Tunneling is another option for allowing Mythling to connect to the 
