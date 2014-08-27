@@ -7,22 +7,45 @@ services to the outside world.  You'll want to set up access controls before
 you open any holes in your firewall.
 
 ###Apache HTTP Proxy
-The preferred
-<SSL>
+The preferred method for securing access to the backend services is to set up
+digest authentication on your Apache web server and then configure proxying for
+the MythTV Services.  This way you can access MythTV, Mythling and MythWeb 
+through the same host:port, and although your credentials are passed securely
+you avoid the overhead of encrypting all HTTP traffic.
+
+The steps for setting up digest authentication and proxying are as follows:
+
+1. Install Apache according to the instructions for your distribution.
+   - Typically the To set up digest authentication you first need to 
+
+```
+<Directory "/var/www/html">
+  Order          deny,allow
+  Allow          from 192.168.0
+  AuthType       Digest
+  AuthName       "MythTV"
+  AuthUserFile   /etc/httpd/conf/httpd-passwords
+  Require        valid-user
+  AllowOverride None
+</Directory>
+```
 
 ###SSH Tunneling
-SSH Tunneling is another option for allowing mythling to connect to the 
+SSH Tunneling is another option for allowing Mythling to connect to the 
 service endpoints from outside your firewall.  The main reason to consider
 SSH tunneling would be if you don't have Apache installed.  The steps for
 setting up SSH tunneling between your device and your backend host are
 straightforward.
 
 1. Make sure SSH is installed and enabled on your backend server.
-2. Configure port forwarding on your router to allow SSH traffic from outside.
+2. Configure port forwarding on your router to allow SSH traffic on port 22 
+from outside.
 3. Install ConnectBot or another SSH client on your device.
-4. Set up a tunneling connection (called port forwarding in ConnectBot) in the SSH client.
+4. Set up a tunneling connection (called port forwarding in ConnectBot) through
+the SSH client.
 5. Test access to the MythTV services from a browser on your device:
    - http://localhost:<specified_port>/Status/GetStatus
-6. Set the Mythling External Backend Host to "localhost", and the MythTV Service Port under Connections to <specified_port>.
+6. Set the Mythling External Backend Host to "localhost", and the MythTV 
+Service Port under Connections to <specified_port>.
 
  
