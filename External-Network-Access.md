@@ -22,7 +22,7 @@ straightforward.
 3. Install ConnectBot or another SSH client on your device.
 4. Set up a tunneling connection (called port forwarding in ConnectBot) in the SSH client.
 5. Test access to the MythTV services from a browser on your device:
-   http://localhost:<specified_port>/Status/GetStatus
+   - http://localhost:<specified_port>/Status/GetStatus
 6. Set the Mythling External Backend Host to "localhost", and the MythTV Service Port under Connections to <specified_port>.
 
  
