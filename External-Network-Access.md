@@ -21,9 +21,8 @@ The steps for setting up digest authentication and proxying are as follows:
    `htdigest /etc/httpd/conf/httpd-passwords <user> <password>`
    - Otherwise: 
    `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
-3. Edit /etc/httpd/conf/httpd.conf to include a section like the following for
-digest authentication:
-   - item
+3. Specify digest authentication in Apache:
+   - Edit /etc/httpd/conf/httpd.conf to include a section like the following:
     ```
     <Directory "/var/www/html">
       Order          deny,allow
