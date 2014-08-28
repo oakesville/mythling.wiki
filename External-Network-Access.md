@@ -22,7 +22,7 @@ The steps for setting up digest authentication and proxying are as follows:
    - Otherwise:<br/>
    `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
 3. Specify digest authentication in Apache:
-   - Edit /etc/httpd/conf/httpd.conf.  Here's an example directive[*](#user-content-disclaimer-):
+   - Edit /etc/httpd/conf/httpd.conf.  Here's an example directive[*](#user-content-disclaimer):
     ```
     <Directory "/var/www/html">
       Order          deny,allow
@@ -44,7 +44,7 @@ straightforward.
 
 1. Make sure SSH is installed and enabled on your backend server.
 2. Configure port forwarding on your router to allow traffic on port 22 
-from outside[*](#disclaimer).
+from outside[*](#user-content-disclaimer).
 3. Install ConnectBot or another SSH client on your device.
 4. Set up a tunneling connection (called port forwarding in ConnectBot) through
 the SSH client.
@@ -58,6 +58,3 @@ Use extreme caution and make sure you know what you're doing when configuring
 Apache and allowing public internet traffic through your router/firewall.  The
 examples posted here are for illustration only.  You assume full responsibility 
 for any changes affecting the security of your personal network.
-
-### Not Related <a id="notRelated"></a>
-This is not related.
