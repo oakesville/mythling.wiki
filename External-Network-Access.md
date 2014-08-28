@@ -53,5 +53,5 @@ the SSH client.
 6. Set the Mythling External Backend Host to "localhost", and the MythTV 
 Service Port under Connections to <specified_port>.
 
-### <a name="disclaimer"></a> Disclaimer
+### <a name="disclaimer">*</a> Disclaimer
 Be careful
