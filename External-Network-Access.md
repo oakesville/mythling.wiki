@@ -22,7 +22,7 @@ The steps for setting up digest authentication and proxying are as follows:
    - Otherwise:<br/>
    `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
 3. Specify digest authentication in Apache:
-   - Edit /etc/httpd/conf/httpd.conf.  Here's an example directive[*](#disclaimer):
+   - Edit /etc/httpd/conf/httpd.conf.  Here's an example directive[*][]:
     ```
     <Directory "/var/www/html">
       Order          deny,allow
@@ -53,7 +53,8 @@ the SSH client.
 6. Set the Mythling External Backend Host to "localhost", and the MythTV 
 Service Port under Connections to <specified_port>.
 
-#### <a name="disclaimer"></a> <a href="#disclaimer>*</a> Disclaimer
+[*]: #disclaimer "*"
+#### <a name="disclaimer"></a>Disclaimer
 Use extreme caution and make sure you know what you're doing when configuring
 Apache and allowing public internet traffic through your router/firewall.  The
 examples posted here are for illustration only.  You assume full responsibility 
