@@ -54,7 +54,8 @@ the SSH client.
 Service Port under Connections to <specified_port>.
 
 [*]: #disclaimer "*"
-#### <a name="disclaimer"></a>Disclaimer
+
+### <a name="disclaimer"></a>Disclaimer
 Use extreme caution and make sure you know what you're doing when configuring
 Apache and allowing public internet traffic through your router/firewall.  The
 examples posted here are for illustration only.  You assume full responsibility 
