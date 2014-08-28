@@ -21,7 +21,7 @@ The steps for setting up digest authentication and proxying are as follows:
    `htdigest /etc/httpd/conf/httpd-passwords <user> <password>`
    - Otherwise:<br/>
    `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
-3. Specify digest authentication in Apache:
+3. Specify digest authentication in Apache [*][]:
    - Edit /etc/httpd/conf/httpd.conf to include a section like the following:
     ```
     <Directory "/var/www/html">
@@ -53,4 +53,4 @@ the SSH client.
 6. Set the Mythling External Backend Host to "localhost", and the MythTV 
 Service Port under Connections to <specified_port>.
 
- 
+[*]: Disclaimer.
