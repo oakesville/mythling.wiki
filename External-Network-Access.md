@@ -21,8 +21,8 @@ The steps for setting up digest authentication and proxying are as follows:
    `htdigest /etc/httpd/conf/httpd-passwords <user> <password>`
    - Otherwise:<br/>
    `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
-3. Specify digest authentication in Apache [*](#disclaimer):
-   - Edit /etc/httpd/conf/httpd.conf to include a section like the following:
+3. Specify digest authentication in Apache:
+   - Edit /etc/httpd/conf/httpd.conf.  Here's an example directive[*](#disclaimer):
     ```
     <Directory "/var/www/html">
       Order          deny,allow
@@ -43,8 +43,8 @@ setting up SSH tunneling between your device and your backend host are
 straightforward.
 
 1. Make sure SSH is installed and enabled on your backend server.
-2. Configure port forwarding on your router to allow SSH traffic on port 22 
-from outside [*](#disclaimer).
+2. Configure port forwarding on your router to allow traffic on port 22 
+from outside[*](#disclaimer).
 3. Install ConnectBot or another SSH client on your device.
 4. Set up a tunneling connection (called port forwarding in ConnectBot) through
 the SSH client.
