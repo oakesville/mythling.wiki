@@ -53,8 +53,7 @@ the SSH client.
 6. Set the Mythling External Backend Host to "localhost", and the MythTV 
 Service Port under Connections to <specified_port>.
 
-[*](#user-content-disclaimer)
-###Disclaimer
+<a href="#user-content-disclaimer>*</a>###Disclaimer
 Use extreme caution and make sure you know what you're doing when configuring
 Apache and allowing public internet traffic through your router/firewall.  The
 examples posted here are for illustration only.  You assume full responsibility 
