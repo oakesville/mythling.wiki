@@ -129,8 +129,8 @@ to be directed to your backend server.[*](#user-content-disclaimer)
    the Web Port configured for this new SSH tunneling connection.
 
 ####Disclaimer
-[*](#user-content-disclaimer) Use extreme caution and make sure you know what
-you're doing when configuring Apache and allowing public Internet traffic 
+[*](#user-content-disclaimer) Use extreme caution
+when configuring Apache and allowing public Internet traffic 
 through your router/firewall.  The examples posted here are for illustration only.
 You assume full responsibility for any changes affecting the security of your
 personal network.  If you have doubts about the meaning of the directives in
