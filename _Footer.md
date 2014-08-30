@@ -1,1 +1,1 @@
-Footer text.
+[Mythling](http://oakesville.github.io/mythling) Wiki How-To Guide
