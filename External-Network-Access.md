@@ -26,31 +26,31 @@ The steps for setting up digest authentication and proxying are as follows:
 3. Configure Apache proxying with digest authentication for the desired MythTV services.[*](#user-content-disclaimer)
    - In Apache 2.4 this can be accomplished by adding a proxy.conf file in the
    directory /etc/httpd/conf.modules.d with the following content:
-      ```
-      <IfModule mod_proxy.c>
-      ProxyRequests Off
-      ProxyTimeout 60
-      ProxyStatus On
-      ProxyPreserveHost On
+     ```
+     <IfModule mod_proxy.c>
+     ProxyRequests Off
+     ProxyTimeout 60
+     ProxyStatus On
+     ProxyPreserveHost On
   
-      <Proxy *>
-        Order allow,deny
-        Allow from 192.168.0
-        AuthType Digest
-        AuthName "MythTV"
-        AuthUserFile /etc/httpd/conf/httpd-passwords
-        Require valid-user
-        Satisfy All
-      </Proxy>
+     <Proxy *>
+       Order allow,deny
+       Allow from 192.168.0
+       AuthType Digest
+       AuthName "MythTV"
+       AuthUserFile /etc/httpd/conf/httpd-passwords
+       Require valid-user
+       Satisfy All
+     </Proxy>
   
-      ProxyPass /Content http://localhost:6544/Content
-      ProxyPass /Dvr http://localhost:6544/Dvr
-      ProxyPass /Guide http://localhost:6544/Guide
-      ProxyPass /Myth http://localhost:6544/Myth
-      ProxyPass /Status http://localhost:6544/Status
-      ProxyPass /Video http://localhost:6544/Video
-      ProxyPass /StorageGroup http://localhost:6544/StorageGroup
-      ```
+     ProxyPass /Content http://localhost:6544/Content
+     ProxyPass /Dvr http://localhost:6544/Dvr
+     ProxyPass /Guide http://localhost:6544/Guide
+     ProxyPass /Myth http://localhost:6544/Myth
+     ProxyPass /Status http://localhost:6544/Status
+     ProxyPass /Video http://localhost:6544/Video
+     ProxyPass /StorageGroup http://localhost:6544/StorageGroup
+     ```
     - Test proxy access and authentication in your browser:<br/>
     `http://<server_ip>/Status/GetStatus`<br/>
     Currently the MythTV services must be proxied at the root path, but there's
@@ -61,18 +61,18 @@ The steps for setting up digest authentication and proxying are as follows:
    you should secure these as well.
    - Here's an example directive for enforcing digest authentication for
      general access in /etc/httpd/conf/httpd.conf:[*](#user-content-disclaimer)
-    ```
-    <Directory "/var/www/html">
-        Order          allow,deny
-        Allow          from 192.168.0
-        AuthType       Digest
-        AuthName       "MythTV"
-        AuthUserFile   /etc/httpd/conf/httpd-passwords
-        Require        valid-user
-        AllowOverride  None
-        Satisfy        All
-    </Directory>
-    ```
+     ```
+     <Directory "/var/www/html">
+         Order          allow,deny
+         Allow          from 192.168.0
+         AuthType       Digest
+         AuthName       "MythTV"
+         AuthUserFile   /etc/httpd/conf/httpd-passwords
+         Require        valid-user
+         AllowOverride  None
+         Satisfy        All
+     </Directory>
+     ```
 5. Test internal access through Mythling with digest authentication.
    - Under Mythling's Connection preferences, set the MythTV Service Port to
    port 80, or whatever port you've configured Apache to use.  If you're
