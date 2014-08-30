@@ -60,7 +60,8 @@ The steps for setting up digest authentication and proxying are as follows:
 4. If you've set up [[Mythling Media Services]] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
    you should secure these as well.
    - Here's an example directive for enforcing digest authentication for
-     general access in /etc/httpd/conf/httpd.conf:[*](#user-content-disclaimer)<br/>
+     general access in /etc/httpd/conf/httpd.conf:[*](#user-content-disclaimer)
+     
      ```
      <Directory "/var/www/html">
          Order          allow,deny
