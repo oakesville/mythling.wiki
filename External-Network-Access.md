@@ -53,14 +53,14 @@ The steps for setting up digest authentication and proxying are as follows:
      ```
     - Test proxy access and authentication in your browser:<br/>
     `http://<server_ip>/Status/GetStatus`<br/>
-    Currently the MythTV services must be proxied at the root path, but there's
+    Currently MythTV services must be proxied at the root path, but there's
     an upcoming enhancement to support proxying through a subpath:
     https://github.com/oakesville/mythling/issues/11
     
 4. If you've set up [[Mythling Media Services]] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
    you should secure these as well.
    - Here's an example directive for enforcing digest authentication for
-     general access in /etc/httpd/conf/httpd.conf:[*](#user-content-disclaimer)
+     general access in /etc/httpd/conf/httpd.conf:[*](#user-content-disclaimer)<br/>
      ```
      <Directory "/var/www/html">
          Order          allow,deny
