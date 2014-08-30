@@ -18,20 +18,56 @@ The steps for setting up digest authentication and proxying are as follows:
 1. Install Apache according to the instructions for your distribution.
 2. Add a user in the httpd-passwords file:
    - If the httpd-passwords file already exists:<br/>
-   `htdigest /etc/httpd/conf/httpd-passwords <user> <password>`
+   `sudo htdigest /etc/httpd/conf/httpd-passwords MythTV <user>`
    - Otherwise:<br/>
-   `htdigest -c /etc/httpd/conf/httpd-passwords <user> <password>`
-3. Specify digest authentication in Apache:
-   - Edit /etc/httpd/conf/httpd.conf.  Here's an example directive: [*](#user-content-disclaimer)
+   `sudo htdigest -c /etc/httpd/conf/httpd-passwords MythTV <user>`
+3. Configure Apache proxying with digest authentication for the desired MythTV services. [*](#user-content-disclaimer)
+   In Apache 2.4 this can be accomplished by adding a proxy.conf file in the
+   directory /etc/httpd/conf.modules.d with the following content:
+    ```
+    <IfModule mod_proxy.c>
+    ProxyRequests Off
+    ProxyTimeout 60
+    ProxyStatus On
+    ProxyPreserveHost On
+
+    <Proxy *>
+      Order allow,deny
+      Allow from 192.168.0
+      AuthType Digest
+      AuthName "MythTV"
+      AuthUserFile /etc/httpd/conf/httpd-passwords
+      Require valid-user
+      Satisfy All
+    </Proxy>
+
+    ProxyPass /Content http://localhost:6544/Content
+    ProxyPass /Dvr http://localhost:6544/Dvr
+    ProxyPass /Guide http://localhost:6544/Guide
+    ProxyPass /Myth http://localhost:6544/Myth
+    ProxyPass /Status http://localhost:6544/Status
+    ProxyPass /Video http://localhost:6544/Video
+    ProxyPass /StorageGroup http://localhost:6544/StorageGroup
+    ```
+    
+    Test proxy access and authentication in your browser:
+    `http://<server_ip>/Status/GetStatus`
+    Currently the MythTV services must be proxied at the root path, but there's
+    an upcoming enhancement to support proxying to a subpath:
+    https://github.com/oakesville/mythling/issues/11
+4. Specify digest authentication in Apache:
+   - Edit the Apache web server configuration file (usually 
+     /etc/httpd/conf/httpd.conf).  Here's an example directive: [*](#user-content-disclaimer)
     ```
     <Directory "/var/www/html">
-      Order          deny,allow
-      Allow          from 192.168.0
-      AuthType       Digest
-      AuthName       "MythTV"
-      AuthUserFile   /etc/httpd/conf/httpd-passwords
-      Require        valid-user
-      AllowOverride None
+        Order          allow,deny
+        Allow          from 192.168.0
+        AuthType       Digest
+        AuthName       "MythTV"
+        AuthUserFile   /etc/httpd/conf/httpd-passwords
+        Require        valid-user
+        AllowOverride  None
+        Satisfy        All
     </Directory>
     ```
 
@@ -44,7 +80,7 @@ straightforward.
 
 1. Make sure SSH is installed and enabled on your backend server.
 2. Configure port forwarding on your router to allow traffic on port 22 
-from outside [*](#user-content-disclaimer).
+from outside. [*](#user-content-disclaimer)
 3. Install ConnectBot or another SSH client on your device.
 4. Set up a tunneling connection (called port forwarding in ConnectBot) through
 the SSH client.
@@ -53,8 +89,12 @@ the SSH client.
 6. Set the Mythling External Backend Host to "localhost", and the MythTV 
 Service Port under Connections to <specified_port>.
 
-###Disclaimer
-[*](#user-content-disclaimer) Use extreme caution and make sure you know what you're doing when configuring
-Apache and allowing public internet traffic through your router/firewall.  The
-examples posted here are for illustration only.  You assume full responsibility 
-for any changes affecting the security of your personal network.
+####Disclaimer
+[*](#user-content-disclaimer) Use extreme caution and make sure you know what
+you're doing when configuring Apache and allowing public internet traffic 
+through your router/firewall.  The examples posted here are for illustration only.
+You assume full responsibility for any changes affecting the security of your
+personal network.  If you have doubts about the meaning of the directives in
+the examples, refer to the [Apache documentation]
+(http://httpd.apache.org/docs/2.4/mod/core.html), and/or the documentation for
+your router. 
