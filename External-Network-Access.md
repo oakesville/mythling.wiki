@@ -17,6 +17,7 @@ you avoid the overhead of encrypting all HTTP traffic.
 The steps for setting up digest authentication and proxying are as follows:
 
 1. Install Apache according to the instructions for your distribution.
+
 2. Add a user in the httpd-passwords file:
    - If the httpd-passwords file already exists:<br/>
    `sudo htdigest /etc/httpd/conf/httpd-passwords MythTV <user>`
@@ -55,6 +56,7 @@ The steps for setting up digest authentication and proxying are as follows:
     Currently the MythTV services must be proxied at the root path, but there's
     an upcoming enhancement to support proxying through a subpath:
     https://github.com/oakesville/mythling/issues/11<br/>
+    
 4. If you've set up [[Mythling Media Services]] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
    you should secure these as well.
    - Here's an example directive for enforcing digest authentication for
@@ -78,7 +80,8 @@ The steps for setting up digest authentication and proxying are as follows:
    same value.
    - Under Credentials set the MythTV (and optionally the Backend Web) Auth
      Type to Digest, and enter the user/password you added using htdigest above.
-   - View your media in Mythling to verify access.  
+   - View your media in Mythling to verify access.
+   
 6. Once you've confirmed that digest authentication is enforced, the final step
    is to set up port forwarding on your router.[*](#user-content-disclaimer)
    This opens up your web server to the Internet on the designated port, and
