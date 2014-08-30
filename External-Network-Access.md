@@ -19,7 +19,7 @@ The steps for setting up digest authentication and proxying are as follows:
 1. Install Apache according to the instructions for your distribution.
 
 2. Add a user in the httpd-passwords file:
-   - If the httpd-passwords file already exists:<br/>
+   - If httpd-passwords already exists:<br/>
    `sudo htdigest /etc/httpd/conf/httpd-passwords MythTV <user>`
    - Otherwise:<br/>
    `sudo htdigest -c /etc/httpd/conf/httpd-passwords MythTV <user>`
