@@ -55,7 +55,7 @@ The steps for setting up digest authentication and proxying are as follows:
     `http://<server_ip>/Status/GetStatus`<br/>
     Currently the MythTV services must be proxied at the root path, but there's
     an upcoming enhancement to support proxying through a subpath:
-    https://github.com/oakesville/mythling/issues/11<br/>
+    https://github.com/oakesville/mythling/issues/11
     
 4. If you've set up [[Mythling Media Services]] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
    you should secure these as well.
@@ -96,9 +96,12 @@ setting up SSH tunneling between your device and your backend host are
 as follows.
 
 1. Make sure SSH is installed and enabled on your backend server.
+
 2. Configure port forwarding on your router to allow outside traffic on port 22 
 to be directed to your backend server.[*](#user-content-disclaimer)
+
 3. Install ConnectBot or another SSH client on your device.
+
 4. Set up a tunneling connection through your SSH client.  In ConnectBot:
    - Select "ssh" in the protocol dropdown, and enter the <username>@<ip>:<port>
    for logging in to your backend server.  (The SSH port is almost always 22).
@@ -107,14 +110,17 @@ to be directed to your backend server.[*](#user-content-disclaimer)
    - On the ConnectBot main screen, long-press the new connection and select
    "Edit port forwards".  Tap the menu and select "Add port forward".
    - Enter a nickname, select Local as the type, set the source port to
-   something arbitrary and for destination enter <backend_ip>:6544.   
+   something arbitrary and for destination enter <backend_ip>:6544.
+      
 5. Test access to the MythTV services from a browser on your device:
    - http://localhost:<specified_port>/Status/GetStatus<br/>
    The <specified_port> is the local source port you configured for
    tunneling in ConnectBot or your SSH client.
+   
 6. For access in Mythling, under Network preferences set the External Backend
    Host to "localhost", and under Connections set the MythTV Service Port to
    the same port you accessed from your browser in step 5.
+   
 7. If you've installed [[Mythling Media Services]] or 
    [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL),
    set up a separate SSH tunneling connection to access them.  Then under Network
