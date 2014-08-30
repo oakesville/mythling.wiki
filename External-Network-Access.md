@@ -4,11 +4,12 @@ you can set up external access according to the steps outlined here.
 ###Security
 It goes without saying that security is paramount when exposing media
 services to the outside world.  You'll want to set up access controls before
-you open any holes in your firewall.
+opening any holes in your firewall.
 
 ###Apache HTTP Proxy
-The preferred method for securing access to the backend services is to set up
-digest authentication on your Apache web server and then configure proxying for
+The preferred method for securing access to backend services is to set up
+[digest authentication](http://en.wikipedia.org/wiki/Digest_access_authentication)
+on your Apache web server and then configure proxying for
 MythTV services.  This way you can access MythTV, Mythling and MythWeb 
 through the same host:port, and although your credentials are passed securely
 you avoid the overhead of encrypting all HTTP traffic.
@@ -53,7 +54,7 @@ The steps for setting up digest authentication and proxying are as follows:
     `http://<server_ip>/Status/GetStatus`<br/>
     Currently the MythTV services must be proxied at the root path, but there's
     an upcoming enhancement to support proxying through a subpath:
-    https://github.com/oakesville/mythling/issues/11
+    https://github.com/oakesville/mythling/issues/11<br/>
 4. If you've set up [[Mythling Media Services]] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
    you should secure these as well.
    - Here's an example directive for enforcing digest authentication for
