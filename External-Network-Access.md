@@ -1,15 +1,15 @@
-When you're ready to access your MythTV content from outside your home network,
-you'll want to set up external access according to the steps outlined here.
+When you're ready to access MythTV content from outside your home network,
+you can set up external access according to the steps outlined here.
 
 ###Security
-It goes without saying that security is paramount when exposing your media
+It goes without saying that security is paramount when exposing media
 services to the outside world.  You'll want to set up access controls before
 you open any holes in your firewall.
 
 ###Apache HTTP Proxy
 The preferred method for securing access to the backend services is to set up
 digest authentication on your Apache web server and then configure proxying for
-the MythTV Services.  This way you can access MythTV, Mythling and MythWeb 
+MythTV services.  This way you can access MythTV, Mythling and MythWeb 
 through the same host:port, and although your credentials are passed securely
 you avoid the overhead of encrypting all HTTP traffic.
 
@@ -52,9 +52,9 @@ The steps for setting up digest authentication and proxying are as follows:
     - Test proxy access and authentication in your browser:<br/>
     `http://<server_ip>/Status/GetStatus`<br/>
     Currently the MythTV services must be proxied at the root path, but there's
-    an upcoming enhancement to support proxying to a subpath:
+    an upcoming enhancement to support proxying through a subpath:
     https://github.com/oakesville/mythling/issues/11
-4. If you've set up [Mythling Media Services] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
+4. If you've set up [[Mythling Media Services]] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
    you should secure these as well.
    - Here's an example directive for enforcing digest authentication for
      general access in /etc/httpd/conf/httpd.conf:[*](#user-content-disclaimer)
@@ -76,35 +76,54 @@ The steps for setting up digest authentication and proxying are as follows:
    hosting Mythling or MythWeb as well, set the Backend Web Server port to the
    same value.
    - Under Credentials set the MythTV (and optionally the Backend Web) Auth
-     Type to Digest, and enter the credentials you added using htdigest above.
+     Type to Digest, and enter the user/password you added using htdigest above.
    - View your media in Mythling to verify access.  
-5. Once you've confirmed that digest authentication is enforced, the final step
-   is to open up port 80 on your router.     
+6. Once you've confirmed that digest authentication is enforced, the final step
+   is to set up port forwarding on your router.[*](#user-content-disclaimer)
+   This opens up your web server to the Internet on the designated port, and
+   forwards traffic to your backend server.  The procedure for this should be
+   spelled out in your router's documentation.     
 
 ###SSH Tunneling
 SSH Tunneling is another option for allowing Mythling to connect to the 
 service endpoints from outside your firewall.  The main reason to consider
 SSH tunneling would be if you don't have Apache installed.  The steps for
 setting up SSH tunneling between your device and your backend host are
-straightforward.
+as follows.
 
 1. Make sure SSH is installed and enabled on your backend server.
-2. Configure port forwarding on your router to allow traffic on port 22 
-from outside.[*](#user-content-disclaimer)
+2. Configure port forwarding on your router to allow outside traffic on port 22 
+to be directed to your backend server.[*](#user-content-disclaimer)
 3. Install ConnectBot or another SSH client on your device.
-4. Set up a tunneling connection (called port forwarding in ConnectBot) through
-the SSH client.
+4. Set up a tunneling connection through your SSH client.  In ConnectBot:
+   - Select "ssh" in the protocol dropdown, and enter the <username>@<ip>:<port>
+   for logging in to your backend server.  (The SSH port is almost always 22).
+   - Acknowledge the server identity disclaimer and enter your password to
+   connect.  After successfully connecting, type "exit" to close the session.
+   - On the ConnectBot main screen, long-press the new connection and select
+   "Edit port forwards".  Tap the menu and select "Add port forward".
+   - Enter a nickname, select Local as the type, set the source port to
+   something arbitrary and for destination enter <backend_ip>:6544.   
 5. Test access to the MythTV services from a browser on your device:
-   - http://localhost:<specified_port>/Status/GetStatus
-6. Set the Mythling External Backend Host to "localhost", and the MythTV 
-Service Port under Connections to <specified_port>.
+   - http://localhost:<specified_port>/Status/GetStatus<br/>
+   The <specified_port> is the local source port you configured for
+   tunneling in ConnectBot or your SSH client.
+6. For access in Mythling, under Network preferences set the External Backend
+   Host to "localhost", and under Connections set the MythTV Service Port to
+   the same port you accessed from your browser in step 5.
+7. If you've installed [[Mythling Media Services]] or 
+   [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL),
+   set up a separate SSH tunneling connection to access them.  Then under Network
+   preferences enter localhost as the External Backend, and under Connections enter
+   the Web Port configured for this new SSH tunneling connection.
 
 ####Disclaimer
 [*](#user-content-disclaimer) Use extreme caution and make sure you know what
-you're doing when configuring Apache and allowing public internet traffic 
+you're doing when configuring Apache and allowing public Internet traffic 
 through your router/firewall.  The examples posted here are for illustration only.
 You assume full responsibility for any changes affecting the security of your
 personal network.  If you have doubts about the meaning of the directives in
 the examples, refer to the [Apache documentation]
-(http://httpd.apache.org/docs/2.4/mod/core.html), and/or the documentation for
-your router. 
+(http://httpd.apache.org/docs/2.4/mod/core.html).  If you're unsure about the 
+port forwarding setup for your router, consult its documentation or enlist
+guidance from the manufacturer's customer support.
