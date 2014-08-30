@@ -21,8 +21,8 @@ The steps for setting up digest authentication and proxying are as follows:
    `sudo htdigest /etc/httpd/conf/httpd-passwords MythTV <user>`
    - Otherwise:<br/>
    `sudo htdigest -c /etc/httpd/conf/httpd-passwords MythTV <user>`
-3. Configure Apache proxying with digest authentication for the desired MythTV services. [*](#user-content-disclaimer)
-   In Apache 2.4 this can be accomplished by adding a proxy.conf file in the
+3. Configure Apache proxying with digest authentication for the desired MythTV services.[*](#user-content-disclaimer)
+   - In Apache 2.4 this can be accomplished by adding a proxy.conf file in the
    directory /etc/httpd/conf.modules.d with the following content:
     ```
     <IfModule mod_proxy.c>
@@ -49,15 +49,15 @@ The steps for setting up digest authentication and proxying are as follows:
     ProxyPass /Video http://localhost:6544/Video
     ProxyPass /StorageGroup http://localhost:6544/StorageGroup
     ```
-    
-    Test proxy access and authentication in your browser:
-    `http://<server_ip>/Status/GetStatus`
+    - Test proxy access and authentication in your browser:<br/>
+    `http://<server_ip>/Status/GetStatus`<br/>
     Currently the MythTV services must be proxied at the root path, but there's
     an upcoming enhancement to support proxying to a subpath:
     https://github.com/oakesville/mythling/issues/11
-4. Specify digest authentication in Apache:
-   - Edit the Apache web server configuration file (usually 
-     /etc/httpd/conf/httpd.conf).  Here's an example directive: [*](#user-content-disclaimer)
+4. If you've set up [Mythling Media Services] or [MythWeb](https://github.com/MythTV/mythweb/blob/cc3c3aeceff85c44803129c5eaa70b766f98d10a/INSTALL)
+   you should secure these as well.
+   - Here's an example directive for enforcing digest authentication for
+     general access in /etc/httpd/conf/httpd.conf:[*](#user-content-disclaimer)
     ```
     <Directory "/var/www/html">
         Order          allow,deny
@@ -70,6 +70,16 @@ The steps for setting up digest authentication and proxying are as follows:
         Satisfy        All
     </Directory>
     ```
+5. Test internal access through Mythling with digest authentication.
+   - Under Mythling's Connection preferences, set the MythTV Service Port to
+   port 80, or whatever port you've configured Apache to use.  If you're
+   hosting Mythling or MythWeb as well, set the Backend Web Server port to the
+   same value.
+   - Under Credentials set the MythTV (and optionally the Backend Web) Auth
+     Type to Digest, and enter the credentials you added using htdigest above.
+   - View your media in Mythling to verify access.  
+5. Once you've confirmed that digest authentication is enforced, the final step
+   is to open up port 80 on your router.     
 
 ###SSH Tunneling
 SSH Tunneling is another option for allowing Mythling to connect to the 
@@ -80,7 +90,7 @@ straightforward.
 
 1. Make sure SSH is installed and enabled on your backend server.
 2. Configure port forwarding on your router to allow traffic on port 22 
-from outside. [*](#user-content-disclaimer)
+from outside.[*](#user-content-disclaimer)
 3. Install ConnectBot or another SSH client on your device.
 4. Set up a tunneling connection (called port forwarding in ConnectBot) through
 the SSH client.
