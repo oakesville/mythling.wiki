@@ -164,37 +164,37 @@ import javax.servlet.http.HttpServletResponse;
 
 public class IpRetrieval extends javax.servlet.http.HttpServlet {
     protected void doGet(HttpServletRequest req, HttpServletResponse resp)
-      throws ServletException, IOException {
-  resp.setContentType("text/plain");
-  BufferedReader reader = null;
-  try {
-      reader = new BufferedReader(new FileReader(getServletContext()
-        .getRealPath("/ip/ip.txt")));
-      String ip = reader.readLine();
-      resp.getWriter().print(ip);
-  } finally {
-      if (reader != null) {
-    reader.close();
-      }
-  }
+        throws ServletException, IOException {
+    resp.setContentType("text/plain");
+    BufferedReader reader = null;
+    try {
+        reader = new BufferedReader(new FileReader(getServletContext()
+            .getRealPath("/ip/ip.txt")));
+        String ip = reader.readLine();
+        resp.getWriter().print(ip);
+    } finally {
+        if (reader != null) {
+        reader.close();
+        }
+    }
     }
 
     protected void doPost(HttpServletRequest req, HttpServletResponse resp)
-      throws ServletException, IOException {
-  String ip = req.getRemoteAddr();
-  FileWriter writer = null;
-  try {
-      writer = new FileWriter(getServletContext().getRealPath(
-        "/ip/ip.txt"));
-      writer.write(ip);
-      writer.flush();
-  } finally {
-      if (writer != null) {
-        writer.close();
-      }
-  }
-  resp.setContentType("text/plain");
-  resp.getWriter().print(ip);
+        throws ServletException, IOException {
+    String ip = req.getRemoteAddr();
+    FileWriter writer = null;
+    try {
+        writer = new FileWriter(getServletContext().getRealPath(
+            "/ip/ip.txt"));
+        writer.write(ip);
+        writer.flush();
+    } finally {
+        if (writer != null) {
+            writer.close();
+        }
+    }
+    resp.setContentType("text/plain");
+    resp.getWriter().print(ip);
     }
 }
 ``` 
