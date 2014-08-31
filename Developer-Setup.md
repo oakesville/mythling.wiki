@@ -1,7 +1,8 @@
 Build Mythling from GitHub-hosted source, and run this local build on your device.
 
 ###IDE Setup
-1. Install Eclipse with the Android ADT Plugin.
+1. Install [Eclipse](http://www.eclipse.org) with the 
+   Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html).
    - The Mythling project.properties specifies target=android-19, so to compile
      you'll need to install Android 4.4.2 (which can be done through the Android 
      SDK Manager in Eclipse).
