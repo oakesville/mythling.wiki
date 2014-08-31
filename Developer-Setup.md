@@ -18,13 +18,27 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 3. Build the project.
    - To make getting started easy, we've committed the Eclipse .project and .classpath files.
      There's nothing environment-specific in these files so you shouldn't need to change them.
-     By default Eclipse hides these files in Package Explorer view.  However, you can display them
+     By default Eclipse hides these files in Package Explorer view.  You can display them
      by disabling the ".* resources" filter which is accessed via the Package Explorer dropmenu 
      (the down-facing triangle icon in Package Explorer's toolbar).
    - If you've got Eclipse autobuild enabled, the project should build automatically; otherwise
      select Project > Build All from the menu or type ctrl-b.
      
 4. Run in debug mode on your device.
-   - Enable
+   - Uninstall Mythling if you've installed it through the Play Store.
+   - Enable USB Debugging through the Android Settings app.  This option is located under
+     Developer Options.
+   - Connect your device to a USB port on the PC where you're running Eclipse.  (Some
+     Samsung devices require their Kies software to be installed.  Other manufacturers may
+     require specialized installs as well.)
+   - In Eclipse, right click on the mythling project in Package Explorer view and select
+     From the Eclipse menu select Debug As > Android Application.  Select your device under
+     "Choose a running device".  (If you don't have a device or want to test a different profile
+     you can create and use an [Android Virtual Device](https://developer.android.com/tools/devices)
+     to run through the emulator).  Click OK.
+   - ADT will install the Mythling APK on your device and you'll be able to step through the
+     code and evaluate variables.  A good place to start with a breakpoint is in
+     MainActivity.refresh().  
+     
 
 
