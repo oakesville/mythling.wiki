@@ -13,7 +13,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    - Open the Git Repositories view in Eclipse (Window > Show View > Other > Git > Git Repositories).
    - Right-click in Git Repositories view and select "Paste Repository Path or URI".
    - Click through the Git Clone wizard, accepting the defaults unless you're a contributor and
-     you want non-anonymous access or the local repository path is not correct.
+     you want non-anonymous access, or the local repository path is not correct.
 
 ##Build and Run
 1. Build the project.
@@ -22,8 +22,10 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
      By default Eclipse hides these files in Package Explorer view.  You can display them
      by disabling the ".* resources" filter which is accessed via the Package Explorer dropmenu 
      (the down-facing triangle icon in Package Explorer's toolbar).
-   - If you've got Eclipse autobuild enabled, the project should build automatically; otherwise
-     select Project > Build All from the menu or type ctrl-b.
+   - If you've got Eclipse autobuild enabled, the project will have already been built;
+     otherwise select Project > Build All from the menu or type ctrl-b.  In cases when Eclipse
+     complains about the res directory being missing, you may need to select Project > Clean
+     before building.
      
 2. Run in debug mode on your device.
    - Uninstall Mythling if you've installed it through the Play Store.
