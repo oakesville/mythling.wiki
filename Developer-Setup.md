@@ -1,9 +1,10 @@
 Build Mythling from GitHub-hosted source, and run this local build on your device.
 
 ####Contents
-[IDE Setup](IDE Setup)
-[Build and Run](Build and Run)
+[IDE Setup](#ide_setup)
+[Build and Run](#build_and_run)
 
+<a name="ide_setup"/>
 ###IDE Setup
 1. Install [Eclipse](http://www.eclipse.org) with the 
    Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html).
@@ -19,6 +20,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    - Click through the Git Clone wizard, accepting the defaults unless you're a contributor and
      you want non-anonymous access, or the local repository path is not correct.
 
+<a name="build_and_run"/>
 ##Build and Run
 1. Build the project.
    - To make getting started easy, we've committed the Eclipse .project and .classpath files.
