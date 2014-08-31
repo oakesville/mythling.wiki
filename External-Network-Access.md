@@ -148,8 +148,56 @@ designate a URL where the IP address can be retrieved (see Network preferences).
 
 Mythling expects the return value from a GET request against this URL to be a
 plain-text string containing a valid IP address.  If you have a hosted site that
-supports Java servlets, one way to host 
-way to implement this is to 
+supports Java servlets, one way to implement this is to deploy a simple servlet
+that accepts POST requests with the new IP responds to GET requests with this value:
+```
+package com.example.servlet;
+
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.FileWriter;
+import java.io.IOException;
+
+import javax.servlet.ServletException;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
+
+public class IpRetrieval extends javax.servlet.http.HttpServlet {
+    protected void doGet(HttpServletRequest req, HttpServletResponse resp)
+      throws ServletException, IOException {
+  resp.setContentType("text/plain");
+  BufferedReader reader = null;
+  try {
+      reader = new BufferedReader(new FileReader(getServletContext()
+        .getRealPath("/ip/ip.txt")));
+      String ip = reader.readLine();
+      resp.getWriter().print(ip);
+  } finally {
+      if (reader != null) {
+    reader.close();
+      }
+  }
+    }
+
+    protected void doPost(HttpServletRequest req, HttpServletResponse resp)
+      throws ServletException, IOException {
+  String ip = req.getRemoteAddr();
+  FileWriter writer = null;
+  try {
+      writer = new FileWriter(getServletContext().getRealPath(
+        "/ip/ip.txt"));
+      writer.write(ip);
+      writer.flush();
+  } finally {
+      if (writer != null) {
+        writer.close();
+      }
+  }
+  resp.setContentType("text/plain");
+  resp.getWriter().print(ip);
+    }
+}
+``` 
 
 ####Disclaimer
 [*](#user-content-disclaimer) Use extreme caution
