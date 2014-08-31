@@ -4,8 +4,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 1. Install [Eclipse](http://www.eclipse.org) with the 
    Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html).
    - The Mythling project.properties specifies target=android-19, so to compile
-     you'll need to install Android 4.4.2 (which can be done through the Android 
-     SDK Manager in Eclipse).
+     you'll need to install Android 4.4.2 (which can be done through the 
+     [Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html) in Eclipse).
 
 2. Get the source code.
    - Copy the Git repository URL for the Mythling master branch into the clipboard:<br/>
@@ -15,7 +15,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    - Click through the Git Clone wizard, accepting the defaults unless you're a contributor and
      you want non-anonymous access or the local repository path is not correct.
 
-3. Build the project.
+##Build and Run
+1. Build the project.
    - To make getting started easy, we've committed the Eclipse .project and .classpath files.
      There's nothing environment-specific in these files so you shouldn't need to change them.
      By default Eclipse hides these files in Package Explorer view.  You can display them
@@ -24,7 +25,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    - If you've got Eclipse autobuild enabled, the project should build automatically; otherwise
      select Project > Build All from the menu or type ctrl-b.
      
-4. Run in debug mode on your device.
+2. Run in debug mode on your device.
    - Uninstall Mythling if you've installed it through the Play Store.
    - Enable USB Debugging through the Android Settings app.  This option is located under
      Developer Options.
