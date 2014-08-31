@@ -1,11 +1,20 @@
 When you're ready to access MythTV content from outside your home network,
 you can set up external access according to the steps outlined here.
 
+####Contents
+[Security](#user-content-security)<br/>
+[Apache HTTP Proxy](#user-content-apache_http_proxy)<br/>
+[SSH Tunneling](#user-content-ssh_tunneling)<br/>
+[Dynamic IP Retrieval](#user-content-dynamic_ip_retrieval)<br/>
+[Disclaimer](#user-content-disclaimer)<br/> 
+
+<a name="security"/>
 ###Security
 It goes without saying that security is paramount when exposing media
 services to the outside world.  You'll want to set up access controls before
 opening any holes in your firewall.
 
+<a name="apache_http_proxy"/>
 ###Apache HTTP Proxy
 The preferred method for securing access to backend services is to set up
 [digest authentication](http://en.wikipedia.org/wiki/Digest_access_authentication)
@@ -89,6 +98,7 @@ The steps for setting up digest authentication and proxying are as follows:
    forwards traffic to your backend server.  The procedure for this should be
    spelled out in your router's documentation.     
 
+<a name="ssh_tunneling"/>
 ###SSH Tunneling
 SSH Tunneling is another option for allowing Mythling to connect to the 
 service endpoints from outside your firewall.  The main reason to consider
@@ -127,6 +137,19 @@ to be directed to your backend server.[*](#user-content-disclaimer)
    set up a separate SSH tunneling connection to access them.  Then under Network
    preferences enter localhost as the External Backend, and under Connections enter
    the Web Port configured for this new SSH tunneling connection.
+
+<a name="dynamic_ip_retrieval"/>
+###Dynamic IP Retrieval
+If your ISP gives you a dynamically-assigned IP address, you may find that this
+changes frequently enough to interfere with you ability to stream content externally.
+When your IP has been changed and you're outside your network there's usually
+no easy way to determine the new address.  To handle this Mythling allows you to
+designate a URL where the IP address can be retrieved (see Network preferences).
+
+Mythling expects the return value from a GET request against this URL to be a
+plain-text string containing a valid IP address.  If you have a hosted site that
+supports Java servlets, one way to host 
+way to implement this is to 
 
 ####Disclaimer
 [*](#user-content-disclaimer) Use extreme caution
