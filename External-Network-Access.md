@@ -418,19 +418,6 @@ public class IpPost {
             return responseBuffer.toString();
     }
 }
-```
-
-####Disclaimer
-[*](#user-content-disclaimer) Use extreme caution
-when configuring Apache and allowing public Internet traffic 
-through your router/firewall.  The examples posted here are for illustration only.
-You assume full responsibility for any changes affecting the security of your
-personal network.  If you have doubts about the meaning of the directives in
-the examples, refer to the [Apache documentation]
-(http://httpd.apache.org/docs/2.4/mod/core.html).  If you're unsure about the 
-port forwarding setup for your router, consult its documentation or enlist
-guidance from the manufacturer's customer support.
-
 ``` 
 
 ####Disclaimer
