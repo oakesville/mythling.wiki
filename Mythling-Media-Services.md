@@ -41,8 +41,8 @@ heavy lifting involved in actually transcoding and streaming content.
 ###Video Categorization
 One of the main UI actions in Mythling is selecting between the available media types
 (Recordings, Live TV, Videos, Movies, and TV Series).  The Recordings list gets its data from
-the MythTV **recorded** db table.  Live TV takes its data from the MythTV downloaded listings
-in the *program" table.  The Videos, Movie and TV Series categories all come from the MythVideo
+the MythTV *recorded* db table.  Live TV takes its data from the MythTV downloaded listings
+in the *program* table.  The Videos, Movie and TV Series categories all come from the MythVideo
 db tables.  The mechanism used to segregate videos into these three types is what we call
 Video Categorization.  Three different methods are supported: Directories, Metadata and None
 (see the Categories preference screen in Mythling).
