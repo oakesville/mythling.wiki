@@ -58,6 +58,7 @@ For Metadata categorization, the logic is as follows:
   - If the *inetref* column is not populated then the item is considered a Video.
   - If *inetref* is populated but neither *season* nor *episode* is populated, the item is considered a Movie.
   - If *inetref* is populated and either *season* or *episode* is present, the item is considered a TV Series.   
+
 If None is selected as the categorization method, then all items are considered Videos.  This same logic
 applies whether you're using Mythling or MythTV media list services.
 
