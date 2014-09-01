@@ -106,7 +106,7 @@ and displaying artwork from the Coverart storage group:
 
 <a name="storage_groups"/>
 ###Storage Group
-Information about using MythVideo with Storage Groups:
+Information about using MythVideo with Storage Groups:   
 http://www.mythtv.org/wiki/MythVideo#Storage_Groups
-Mythling Video storage group options:
+Mythling Video storage group options:   
 https://github.com/oakesville/mythling/wiki/Video-Storage-Groups
