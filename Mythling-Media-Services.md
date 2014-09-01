@@ -35,12 +35,38 @@ heavy lifting involved in actually transcoding and streaming content.
 4. Configure On Device
    - In the Mythling Connections preferences, enable the Backend Web Server and slide the Media 
      Services switch to Mythling.  In the Credentials section set the Backend Web user and password.
-   - Navigate back to the main screen and it'll use Mythling services to populate the list. 
+   - Navigate back to the main screen and it'll now use Mythling services for populating its lists. 
 
 <a name="supported_parameters"/>
 ###Supported Parameters
-better understand how svcs are used,
-type param: recordings,liveTv,videos,movies,tvSeries,music
+In case you'd like to access the Mythling services directly, or you just want a better understanding of how
+they work, here's a complete list of supported parameters with their possible values.  These can be appended
+to the URL query string for an HTTP GET request.  The return format is always JSON.
+ - type (mandatory):
+   - recordings
+   - liveTv
+   - videos
+   - movies
+   - tvSeries
+   - search
+ - sort (optional):
+   - title (default)
+   - date
+   - rating
+ - categorizeUsingMetadata (optional):
+   - true (default)
+ - categorizeUsingDirectories (optional):
+   - true
+ - movieDirs (optional, used with categorizeUsingDirectories)
+   - (comma-delimited list of directories containing movies, relative to video base)
+ - tvSeriesDirs (optional, used with categorizeUsingDirectories)
+   - (comma-delimited list of directories containing TV shows, relative to video base)
+ - videoExcludeDirs (optional, used with categorizeUsingDirectories)
+   - (comma-delimited list of directories to exclude, relative to video base)
+ - artworkStorageGroup (optional, for media with associated artwork)
+   - storage group name with the artwork to display for each item
+ - query (mandatory when type=search)
+   - string to search for (case is ignored)
 
 <a name="video_categorization"/>
 ###Video Categorization
