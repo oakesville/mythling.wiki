@@ -18,14 +18,14 @@ opening any holes in your firewall.
 ###Apache HTTP Proxy
 The preferred method for securing access to backend services is to set up
 [digest authentication](http://en.wikipedia.org/wiki/Digest_access_authentication)
-on your Apache web server and then configure proxying for
+on an Apache web server and then configure proxying for
 MythTV services.  This way you can access MythTV, Mythling and MythWeb 
 through the same host:port, and although your credentials are passed securely
 you avoid the overhead of encrypting all HTTP traffic.
 
 The steps for setting up digest authentication and proxying are as follows:
 
-1. Install Apache according to the instructions for your distribution.
+1. Install Apache on your backend server according to the instructions for your distribution.
 
 2. Add a user in the httpd-passwords file:
    - If httpd-passwords already exists:<br/>
@@ -43,13 +43,13 @@ The steps for setting up digest authentication and proxying are as follows:
      ProxyPreserveHost On
   
      <Proxy *>
-       Order allow,deny
-       Allow from 192.168.0
-       AuthType Digest
-       AuthName "MythTV"
-       AuthUserFile /etc/httpd/conf/httpd-passwords
-       Require valid-user
-       Satisfy All
+         Order allow,deny
+         Allow from 192.168.0
+         AuthType Digest
+         AuthName "MythTV"
+         AuthUserFile /etc/httpd/conf/httpd-passwords
+         Require valid-user
+         Satisfy All
      </Proxy>
   
      ProxyPass /Content http://localhost:6544/Content
@@ -145,6 +145,8 @@ changes frequently enough to interfere with you ability to stream content extern
 When your IP has been changed and you're outside your network there's usually
 no easy way to determine the new address.  To handle this Mythling allows you to
 designate a URL where the IP address can be retrieved (see Network preferences).
+Note: this doesn't work with SSH tunneling since the backend host known to Mythling
+is "localhost".
 
 Mythling expects the return value from a GET request against this URL to be a
 plain-text string containing a valid IP address.  If you have a hosted site that
