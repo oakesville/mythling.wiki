@@ -59,7 +59,7 @@ For Metadata categorization, the logic is as follows:
   - If *inetref* is populated but neither *season* nor *episode* is populated, the item is considered a Movie.
   - If *inetref* is populated and either *season* or *episode* is present, the item is considered a TV Series.   
 
-If None is selected as the categorization method, then all items are considered Videos.  This same logic
+If None is selected as the categorization method, then all items are considered Videos.  All this same logic
 applies whether you're using Mythling or MythTV media list services.
 
 For Movies and TV Series in Detail Mode, Mythling can display a link to an external site for information
@@ -95,6 +95,9 @@ to the URL query string for an HTTP GET request.  The return format is always JS
    - (comma-delimited list of directories to exclude, relative to video base)
  - artworkStorageGroup (optional, for media with associated artwork)
    - storage group name with the artwork to display for each item
+ - albumArtSongLevel (optional, used with type=music)
+   - true (music artwork is different for each song rather than album) 
+   - false (default)
  - query (mandatory when type=search)
    - string to search for (case is ignored)
    
@@ -104,7 +107,16 @@ and displaying artwork from the Coverart storage group:
 
 <a name="storage_groups"/>
 ###Storage Groups
-Mythling services work with or without Video Storage groups.
+Mythling services work with or without [MythVideo Storage groups](http://www.mythtv.org/wiki/MythVideo#Storage_Groups)
+(however, refer to the first item under [Limitations](#user-content-limitations) below).
+
+For displaying artwork in Mythling Detail Mode, it's required that you set up artwork storage groups.
+These can include any of the following:
+ - Coverart
+ - Fanart
+ - Banners
+ - Screenshots
+On the Artwork preference screen you can select which storage group contains the desired artwork for each media type.
 
 <a name="limitations">
 ###Limitations
