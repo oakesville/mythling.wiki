@@ -105,8 +105,8 @@ and displaying artwork from the Coverart storage group:
 `http://192.168.0.69/mythling/media.php?type=movies&sort=title&movieDirs=Horror%2CPre-Code&tvSeriesDirs=TV+Shows&videoExcludeDirs=Home+Movies&artworkStorageGroup=Coverart`
 
 <a name="storage_groups"/>
-###Storage Group
+###Storage Groups
 Information about using MythVideo with Storage Groups:   
-http://www.mythtv.org/wiki/MythVideo#Storage_Groups
+http://www.mythtv.org/wiki/MythVideo#Storage_Groups   
 Mythling Video storage group options:   
 https://github.com/oakesville/mythling/wiki/Video-Storage-Groups
