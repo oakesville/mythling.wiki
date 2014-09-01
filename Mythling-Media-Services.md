@@ -10,8 +10,8 @@ heavy lifting involved in actually transcoding and streaming content.
 
 ####Contents
 [Setup](#user-content-setup)<br/>
-[Supported Parameters](#user-content-supported_parameters)<br/>
 [Video Categorization](#user-content-video_categorization)<br/>
+[Supported Parameters](#user-content-supported_parameters)<br/>
 [Storage Groups](#user-content-storage_groups)<br/> 
 [Limitations](#user-content-limitations)<br/>
 
@@ -36,6 +36,33 @@ heavy lifting involved in actually transcoding and streaming content.
    - In the Mythling Connections preferences, enable the Backend Web Server and slide the Media 
      Services switch to Mythling.  In the Credentials section set the Backend Web user and password.
    - Navigate back to the main screen and it'll now use Mythling services for populating its lists. 
+
+<a name="video_categorization"/>
+###Video Categorization
+One of the main UI actions in Mythling is to select between the available media types
+(Recordings, Live TV, Videos, Movies, and TV Series).  The Recordings list gets its data from
+the MythTV *recorded* db table.  Live TV takes its data from the MythTV downloaded listings
+in the *program" table.  The Videos, Movie and TV Series categories all come from the MythVideo
+db tables.  The mechanism used to segregate videos into these three types is what we call
+Video Categorization.  Three different methods are supported: Directories, Metadata and None
+(see the Categories preference screen in Mythling).
+
+If Directories are used to categorize videos, then any videos under the designated server directories
+are considered Movies and TV Series, and everything else is considered Videos.  If Metadata is selected,
+information in the *videometadata* table is used to decide what's a Movie vs TV Series vs plain Video.
+(See the MythTV Wiki [MythVideo Metadata Lookup](http://www.mythtv.org/wiki/MythVideo#Metadata_Lookup)
+topic for a discussion on how to populate this table.
+For Metadata categorization, the logic is as follows:
+  - If the *inetref* column is not populated then the item is considered a Video.
+  - If *inetref* is populated but neither *season* nor *episode* is populated, the item is considered a Movie.
+  - If *inetref* is populated and either *season* or *episode* is present, the item is considered a TV Series.
+If None is selected as the categorization method, then all items are considered Videos.  This same logic
+applies whether you're using Mythling or MythTV media list services.
+
+For Movies and TV Series in Detail Mode, Mythling can display a link to an external site for information
+about the item.  The Base URLs for these links can be specified in the Categories preference screen.  The
+*inetref* value for the item is appended to the base URL to build the link destination.  A Custom Base URL
+can also be designated, to which the URL-encoded item title is appended as an alternate link.
 
 <a name="supported_parameters"/>
 ###Supported Parameters
@@ -71,13 +98,6 @@ to the URL query string for an HTTP GET request.  The return format is always JS
 Here's an example URL to list movies sorted by date, categorized using directories, 
 and displaying artwork from the Coverart storage group:   
 `http://192.168.0.69/mythling/media.php?type=movies&sort=title&movieDirs=Horror%2CPre-Code&tvSeriesDirs=TV+Shows&videoExcludeDirs=Home+Movies&artworkStorageGroup=Coverart`
-
-
-<a name="video_categorization"/>
-###Video Categorization
-metadata or directories (prefs explanation)
-videos metadata categorization (both Mythling and MythTV services): season/ep=tv, inetref & !seas/ep=movie
-base urls prefs 
 
 <a name="storage_groups"/>
 ###Storage Groups
