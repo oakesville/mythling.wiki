@@ -48,16 +48,16 @@ Video Categorization.  Three different methods are supported: Directories, Metad
 (see the Categories preference screen in Mythling).
 
 If Directories are used to categorize videos, then any files under the server directories
-designated under Categories preferences are considered Movies and TV Series respectively
-(see [Supported Parameters](#user-content-supported_parameters)),
+designated in Mythling's Categories prefs are considered Movies and TV Series respectively
+(also see [Supported Parameters](#user-content-supported_parameters)),
 and everything else is considered Videos.  If Metadata is selected,
 information in the *videometadata* table is used to decide what's a Movie vs TV Series vs plain Video.
 (See the MythTV Wiki [MythVideo Metadata Lookup](http://www.mythtv.org/wiki/MythVideo#Metadata_Lookup)
-topic for a discussion on how to populate this table.
+topic for a discussion on how to populate this table.)
 For Metadata categorization, the logic is as follows:
   - If the *inetref* column is not populated then the item is considered a Video.
   - If *inetref* is populated but neither *season* nor *episode* is populated, the item is considered a Movie.
-  - If *inetref* is populated and either *season* or *episode* is present, the item is considered a TV Series.
+  - If *inetref* is populated and either *season* or *episode* is present, the item is considered a TV Series.   
 If None is selected as the categorization method, then all items are considered Videos.  This same logic
 applies whether you're using Mythling or MythTV media list services.
 
