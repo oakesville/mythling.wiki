@@ -143,13 +143,15 @@ to be directed to your backend server.[*](#user-content-disclaimer)
 If your ISP gives you a dynamically-assigned IP address, you may find that this
 changes frequently enough to interfere with you ability to stream content externally.
 When your IP has been changed and you're outside your network there's usually
-no easy way to determine the new address.  To handle this Mythling allows you to
+no easy way to determine the new address.
+
+To handle this Mythling allows you to
 designate a URL where the IP address can be retrieved (see Network preferences).
 Note: this doesn't work with SSH tunneling since the backend host known to Mythling
-is "localhost".
+is "localhost".  Mythling expects the return value from a GET request against this URL to be a
+plain-text string containing a valid IP address.
 
-Mythling expects the return value from a GET request against this URL to be a
-plain-text string containing a valid IP address.  If you have a hosted site that
+ - If you have a hosted site that
 supports Java servlets, one way to implement this is to deploy a simple servlet
 that accepts POST requests with the new IP responds to GET requests with this value:
 ```
@@ -198,7 +200,7 @@ public class IpRetrieval extends javax.servlet.http.HttpServlet {
     }
 }
 ```
-Then on your backend server you can schedule a cron job to periodically POST the
+ - Then on your backend server you can schedule a cron job to periodically POST the
 IP address assigned by your ISP.  If Java's available you can use a program like
 the following:
 ```
