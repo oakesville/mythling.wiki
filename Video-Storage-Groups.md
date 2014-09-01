@@ -5,6 +5,6 @@ you'll need to compile MythTV from sources and include the following GitHub pull
 https://github.com/MythTV/mythtv/pull/84
 
 Currently Mythling services can only support a single directory for the Videos storage group
-(see [Limitations](Mythling-Media-Services##user-content-limitations)).
+(see [Limitations](Mythling-Media-Services#user-content-limitations)).
 
 ###Artwork Storage Groups
