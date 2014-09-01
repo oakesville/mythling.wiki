@@ -27,14 +27,15 @@ heavy lifting involved in actually transcoding and streaming content.
    - If necessary, edit the first four lines to reflect your MythTV database information. 
    - Copy media.php somewhere under your Apache document root.  The suggested location is mythling/media.php.
    - Test service access from a browser:   
-     http://<backend_ip>/mythling/media.php?type=recordings
+     http://&lt;backend_ip>/mythling/media.php?type=recordings
 
 3. Open External Access
    - For access from the Internet, configure Apache HTTP Proxying as described in [[External Network Access]].
    
 4. Configure On Device
    - In the Mythling Connections preferences, enable the Backend Web Server and slide the Media 
-     Services switch to Mythling.  In the Credentials section set the Backend Web user and password. 
+     Services switch to Mythling.  In the Credentials section set the Backend Web user and password.
+   - Navigate back to the main screen and it'll use Mythling services to populate the list. 
 
 <a name="supported_parameters"/>
 ###Supported Parameters
