@@ -13,7 +13,6 @@ heavy lifting involved in actually transcoding and streaming content.
 [Video Categorization](#user-content-video_categorization)<br/>
 [Supported Parameters](#user-content-supported_parameters)<br/>
 [Storage Groups](#user-content-storage_groups)<br/> 
-[Limitations](#user-content-limitations)<br/>
 
 <a name="setup"/>
 ###Setup
@@ -106,20 +105,8 @@ and displaying artwork from the Coverart storage group:
 `http://192.168.0.69/mythling/media.php?type=movies&sort=title&movieDirs=Horror%2CPre-Code&tvSeriesDirs=TV+Shows&videoExcludeDirs=Home+Movies&artworkStorageGroup=Coverart`
 
 <a name="storage_groups"/>
-###Storage Groups
-Mythling services work with or without [MythVideo Storage groups](http://www.mythtv.org/wiki/MythVideo#Storage_Groups)
-(however, refer to the first item under [Limitations](#user-content-limitations) below).
-
-For displaying artwork in Mythling Detail Mode, it's required that you set up artwork storage groups.
-These can include any of the following:
- - Coverart
- - Fanart
- - Banners
- - Screenshots
-On the Artwork preference screen you can select which storage group contains the desired artwork for each media type.
-
-<a name="limitations">
-###Limitations
- - Mythling services work with or without the Videos storage group.
-   However, currently only a single storage group directory is supported:<br/>
-   https://github.com/oakesville/mythling/issues/8
+###Storage Group
+Information about using MythVideo with Storage Groups:
+http://www.mythtv.org/wiki/MythVideo#Storage_Groups
+Mythling Video storage group options:
+https://github.com/oakesville/mythling/wiki/Video-Storage-Groups
