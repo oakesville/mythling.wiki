@@ -20,11 +20,11 @@ heavy lifting involved in actually transcoding and streaming content.
    - If you've installed [MythWeb](http://www.mythtv.org/wiki/MythWeb), you already have everything you need.
 
 2. Install Mythling Services
-   - Download media.php from GitHub:
+   - Download media.php from GitHub:   
      https://github.com/oakesville/mythling/blob/master/media.php
    - If necessary, edit the first four lines to reflect your MythTV database information. 
    - Copy media.php somewhere under your Apache document root.  The suggested location is mythling/media.php.
-   - Test service access from a browser:
+   - Test service access from a browser:   
      http://<backend_ip>/mythling/media.php?type=recordings
 
 3. External Access
