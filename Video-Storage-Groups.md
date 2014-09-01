@@ -8,3 +8,4 @@ Currently Mythling services can only support a single directory for the Videos s
 (see [Limitations](Mythling-Media-Services#user-content-limitations)).
 
 ###Artwork Storage Groups
+Artwork in Mythling detail mode requires supporting storage groups (eg Coverart)
