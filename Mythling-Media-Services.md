@@ -67,6 +67,11 @@ to the URL query string for an HTTP GET request.  The return format is always JS
    - storage group name with the artwork to display for each item
  - query (mandatory when type=search)
    - string to search for (case is ignored)
+   
+Here's an example URL to list movies sorted by date, categorized using directories, 
+and displaying artwork from the Coverart storage group:   
+`http://192.168.0.69/mythling/media.php?type=movies&sort=title&movieDirs=Horror%2CPre-Code&tvSeriesDirs=TV+Shows&videoExcludeDirs=Home+Movies&artworkStorageGroup=Coverart`
+
 
 <a name="video_categorization"/>
 ###Video Categorization
