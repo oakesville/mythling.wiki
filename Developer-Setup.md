@@ -24,6 +24,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 ##Build and Run
 1. Build the project.
    - To make getting started easy, we've committed the Eclipse .project and .classpath files.
+     The settings in these files allow the mythling directory on the file system to be imported as
+     as an Eclipse project.
      There's nothing environment-specific in these files so you shouldn't need to change them.
      By default Eclipse hides these files in Package Explorer view.  You can display them
      by disabling the ".* resources" filter which is accessed via the Package Explorer dropmenu 
