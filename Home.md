@@ -1,4 +1,4 @@
-Mythling Setup Guide
+###Setup Guide
 
 ####Contents
 [MythTV Setup](#user-content-mythtv_setup)<br/>
