@@ -1,7 +1,7 @@
 When you're ready to access MythTV content from outside your home network,
 you can set up external access according to the steps outlined here.
 
-####Contents
+###Contents
 [Security](#user-content-security)<br/>
 [Apache HTTP Proxy](#user-content-apache_http_proxy)<br/>
 [SSH Tunneling](#user-content-ssh_tunneling)<br/>
@@ -153,7 +153,7 @@ plain-text string containing a valid IP address.
 
  - If you have a hosted site that
 supports Java servlets, one way to implement this is to deploy a simple servlet
-that accepts POST requests with the new IP responds to GET requests with this value:
+for getting and setting your IP Address:
 ```
 package com.example.servlet;
 
@@ -168,111 +168,48 @@ import javax.servlet.http.HttpServletResponse;
 
 public class IpRetrieval extends javax.servlet.http.HttpServlet {
     protected void doGet(HttpServletRequest req, HttpServletResponse resp)
-            throws ServletException, IOException {
+    throws ServletException, IOException {
+        if ("true".equals(req.getParameter("update")))
+            writeIp(req.getRemoteAddr());
         resp.setContentType("text/plain");
+        resp.getWriter().print(readIp());
+    }
+
+    protected void writeIp(String ip) throws IOException {
+        FileWriter writer = null;
+        try {
+            writer = new FileWriter(getServletContext().getRealPath(
+                "/ip/ip.txt"));
+            writer.write(ip);
+            writer.flush();
+        } finally {
+            if (writer != null)
+                writer.close();
+        }
+    }
+    
+    String readIp() throws IOException {
         BufferedReader reader = null;
         try {
             reader = new BufferedReader(new FileReader(getServletContext()
                 .getRealPath("/ip/ip.txt")));
-            String ip = reader.readLine();
-            resp.getWriter().print(ip);
+            return reader.readLine();
         } finally {
             if (reader != null)
                 reader.close();
         }
     }
-
-    protected void doPost(HttpServletRequest req, HttpServletResponse resp)
-            throws ServletException, IOException {
-        String ip = req.getRemoteAddr();
-        FileWriter writer = null;
-        try {
-            writer = new FileWriter(getServletContext().getRealPath(
-                "/ip/ip.txt"));
-        writer.write(ip);
-        writer.flush();
-        } finally {
-            if (writer != null)
-                writer.close();
-        }
-        resp.setContentType("text/plain");
-        resp.getWriter().print(ip);
-    }
 }
 ```
  - Then on your backend server you can schedule a cron job to periodically POST the
-IP address assigned by your ISP.  If Java's available you can use a program like
-the following:
+IP address assigned by your ISP.  Here's a wget request against the above servlet that updates the ip
+(assuming you've mapped the IpRetrievalServlet to /ip/*:
 ```
-package com.example.util;
-
-import java.io.BufferedReader;
-import java.io.BufferedWriter;
-import java.io.IOException;
-import java.io.InputStreamReader;
-import java.io.OutputStreamWriter;
-import java.net.HttpURLConnection;
-import java.net.InetAddress;
-import java.net.URL;
-
-public class IpPost {
-    public static void main(String[] args) {
-        if (args.length != 1) {
-            System.err.println("java com.oakesville.util.IpPost <URL>");
-            System.exit(-1);
-        } else {
-            try {
-            IpPost ipPost = new IpPost(args[0]);
-            String ip = InetAddress.getLocalHost().getHostAddress();
-            System.out.println("response: '" + ipPost.post(ip) + "'");
-            } catch (IOException ex) {
-            ex.printStackTrace();
-            System.exit(-1);
-            }
-        }
-    }
-
-    private String url;
-
-    public IpPost(String url) {
-        this.url = url;
-    }
-
-    public String post(String content) throws IOException {
-        HttpURLConnection connection = (HttpURLConnection) new URL(url)
-            .openConnection();
-        connection.setDoOutput(true);
-        connection.setRequestMethod("POST");
-        BufferedReader reader = null;
-        StringBuffer responseBuffer = new StringBuffer();
-    
-        try {
-            BufferedWriter writer = new BufferedWriter(new OutputStreamWriter(
-                connection.getOutputStream()));
-            writer.write(content);
-            writer.close();
-            reader = new BufferedReader(new InputStreamReader(
-                connection.getInputStream()));
-            String line = null;
-            while ((line = reader.readLine()) != null)
-            responseBuffer.append(line).append('\n');
-        } finally {
-            if (reader != null)
-            reader.close();
-            connection.disconnect();
-        }
-    
-        if (responseBuffer.length() > 0)
-            return responseBuffer.toString().substring(0,
-                responseBuffer.length() - 1); // remove extra newline
-        else
-            return responseBuffer.toString();
-    }
-}
+wget http://server:port/ip?update=true
 ``` 
 
 ####Disclaimer
-[*](#user-content-disclaimer) Use extreme caution
+[*](#user-content-disclaimer) Use caution
 when configuring Apache and allowing public Internet traffic 
 through your router/firewall.  The examples posted here are for illustration only.
 You assume full responsibility for any changes affecting the security of your
