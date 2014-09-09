@@ -21,7 +21,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
      you want non-anonymous access, or the local repository path is not correct.
 
 <a name="build_and_run"/>
-##Build and Run
+###Build and Run
 1. Build the project.
    - To make getting started easy, we've committed the Eclipse .project and .classpath files.
      The settings in these files allow the mythling directory on the file system to be imported as
