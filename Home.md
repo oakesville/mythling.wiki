@@ -1,6 +1,5 @@
 ##Setup Guide
 
-####Contents
 [MythTV Setup](#user-content-mythtv_setup)<br/>
 [Mythling Setup](#user-content-mythling_setup)<br/>  
 
