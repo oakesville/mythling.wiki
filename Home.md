@@ -1,7 +1,8 @@
 ##Setup Guide
 
 [MythTV Setup](#user-content-mythtv_setup)<br/>
-[Mythling Setup](#user-content-mythling_setup)<br/>  
+[Mythling Setup](#user-content-mythling_setup)<br/>
+[Learn More](#user-content-learn_more)<br/>  
 
 <a name="mythtv_setup"/>
 ###MythTV Setup
@@ -26,3 +27,8 @@
    2. Walk through the screenshots in the setup guide.  These are accessible from within the app via the
       Help option, or online at:
       http://oakesville.github.io/mythling/help.html
+
+<a name="learn_more"/>
+###Learn More
+   http://oakesville.github.io/mythling
+      
