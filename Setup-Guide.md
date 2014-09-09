@@ -1,12 +1,12 @@
 Mythling Setup Guide
 
-####Contents
+###Contents
 [MythTV Setup](#user-content-mythtv_setup)<br/>
 [Mythling Setup](#user-content-mythling_setup)<br/>  
 
 <a name="mythtv_setup"/>
 ###MythTV Setup
- - Install & Configure MythTV 0.27
+####Install & Configure MythTV 0.27
    1. If you build from source, for HLS streaming you must successfully call for --enable-libx264 when configuring.
    2. Run mythtv-setup on the backend server you'd like to stream from.
      - Under General settings make sure your backend IP address(es) are not set to 127.0.0.1.
@@ -19,8 +19,8 @@ Mythling Setup Guide
      - http://backendip:6544/Status/GetStatus
         
 <a name="mythling_setup"/>
-##Mythling Setup
- - Install & Configure Mythling
+###Mythling Setup
+####Install & Configure Mythling
    1. Download Mythling from the Play Store:<br/>
       https://play.google.com/apps/testing/com.oakesville.mythling
    2. Walk through the screenshots in the setup guide.  These are accessed from within the app via the
