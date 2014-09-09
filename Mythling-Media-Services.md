@@ -8,7 +8,7 @@ in the database).  Mythling services overlap only a fraction of MythTV services,
 are not a substitute by any means.  For example, Mythling services do not perform the
 heavy lifting involved in actually transcoding and streaming content.
 
-####Contents
+###Contents
 [Setup](#user-content-setup)<br/>
 [Video Categorization](#user-content-video_categorization)<br/>
 [Supported Parameters](#user-content-supported_parameters)<br/>

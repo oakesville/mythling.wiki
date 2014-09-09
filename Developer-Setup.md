@@ -1,6 +1,6 @@
 Build Mythling from GitHub-hosted source, and run this local build on your device.
 
-####Contents
+###Contents
 [IDE Setup](#user-content-ide_setup)<br/>
 [Build and Run](#user-content-build_and_run)<br/>  
 
