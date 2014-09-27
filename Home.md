@@ -19,6 +19,8 @@
          than the default (~/.mythtv/tmp/hls).
    3. Test [MythTV Service](http://www.mythtv.org/wiki/Services_API) access.  With your mythbackend running:
      - http://backendip:6544/Status/GetStatus
+   4. If you want to play music on a frontend using Mythling, enable [Frontend Control Socket](http://www.mythtv.org/wiki/Frontend_control_socket):
+     - Run mythfrontend and under General Setup options, check "Enable Network Remote Control Interface".
         
 <a name="mythling_setup"/>
 ###Mythling Setup
