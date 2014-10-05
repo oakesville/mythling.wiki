@@ -44,7 +44,7 @@ The steps for setting up digest authentication and proxying are as follows:
   
      <Proxy *>
          Order allow,deny
-         Allow from 192.168.0
+         Allow from all
          AuthType Digest
          AuthName "MythTV"
          AuthUserFile /etc/httpd/conf/httpd-passwords
@@ -74,7 +74,7 @@ The steps for setting up digest authentication and proxying are as follows:
      ```
      <Directory "/var/www/html">
          Order          allow,deny
-         Allow          from 192.168.0
+         Allow          from all
          AuthType       Digest
          AuthName       "MythTV"
          AuthUserFile   /etc/httpd/conf/httpd-passwords
