@@ -124,7 +124,7 @@ to be directed to your backend server.[*](#user-content-disclaimer)
    something arbitrary and for destination enter <backend_ip>:6544.
       
 5. Test access to the MythTV services from a browser on your device:
-   - http://localhost:<specified_port>/Status/GetStatus<br/>
+   - http://localhost:&lt;specified_port&gt;/Status/GetStatus<br/>
    The &lt;specified_port&gt; is the local source port you configured for
    tunneling in ConnectBot or your SSH client.
    
