@@ -125,7 +125,7 @@ to be directed to your backend server.[*](#user-content-disclaimer)
       
 5. Test access to the MythTV services from a browser on your device:
    - http://localhost:<specified_port>/Status/GetStatus<br/>
-   The <specified_port> is the local source port you configured for
+   The &lt;specified_port&gt; is the local source port you configured for
    tunneling in ConnectBot or your SSH client.
    
 6. For access in Mythling, under Network preferences set the External Backend
