@@ -1,0 +1,97 @@
+--- content.cpp	2014-11-29 14:40:56.859861744 -0700
++++ content.cpp.orig	2014-08-19 23:00:18.355154903 -0600
+@@ -74,19 +74,8 @@
+     // Search for the filename
+     // ------------------------------------------------------------------
+ 
+-    QString sFullFileName;
+-    if (sGroup == "None")
+-    {
+-        // TODO hardcoded root video path
+-        sFullFileName = "/mnt/mythbe/media/mpg/" + sFileName;
+-        LOG(VB_UPNP, LOG_ERR,
+-            QString("GetFile - Using full file path: %1.").arg(sFullFileName));
+-    }
+-    else
+-    {
+-        StorageGroup storage( sGroup );
+-        sFullFileName = storage.FindFile( sFileName );
+-    }
++    StorageGroup storage( sGroup );
++    QString sFullFileName = storage.FindFile( sFileName );
+ 
+     if (sFullFileName.isEmpty())
+     {
+@@ -837,15 +826,8 @@
+     QString sFullFileName;
+     if (sHostName.isEmpty() || sHostName == gCoreContext->GetHostName())
+     {
+-        if (sGroup == "None")
+-        {
+-            sFullFileName = sFileName;
+-        }
+-        else
+-        {
+-            StorageGroup storage( sGroup );
+-            sFullFileName = storage.FindFile( sFileName );
+-        }
++        StorageGroup storage( sGroup );
++        sFullFileName = storage.FindFile( sFileName );
+ 
+         if (sFullFileName.isEmpty())
+         {
+@@ -1027,34 +1009,23 @@
+         return NULL;
+     }
+ 
+-    QString sFileName;
+-    QString sStorageGroup;
+-    if (metadata->GetHost() == "")
++    if ( metadata->GetHost().toLower() != gCoreContext->GetHostName().toLower())
+     {
+-        sStorageGroup = "None";
+-        sFileName = metadata->GetFilename();
+-    }
+-    else
+-    {
+-        if ( metadata->GetHost().toLower() != gCoreContext->GetHostName().toLower())
+-        {
+-            // For Videos storage group we only handle requests for local resources
+-
+-            QString sMsg =
+-                QString("AddVideoLiveStream: Wrong Host '%1' request from '%2'.")
+-                              .arg( gCoreContext->GetHostName())
+-                              .arg( metadata->GetHost() );
++        // We only handle requests for local resources
+ 
+-            LOG(VB_UPNP, LOG_ERR, sMsg);
++        QString sMsg =
++            QString("AddVideoLiveStream: Wrong Host '%1' request from '%2'.")
++                          .arg( gCoreContext->GetHostName())
++                          .arg( metadata->GetHost() );
+ 
+-            throw HttpRedirectException( metadata->GetHost() );
+-        }
++        LOG(VB_UPNP, LOG_ERR, sMsg);
+ 
+-        sStorageGroup = "Videos";
+-        StorageGroup sg(sStorageGroup, metadata->GetHost());
+-        sFileName = sg.FindFile(metadata->GetFilename());
++        throw HttpRedirectException( metadata->GetHost() );
+     }
+ 
++    StorageGroup sg("Videos", metadata->GetHost());
++    QString sFileName = sg.FindFile(metadata->GetFilename());
++
+     // ----------------------------------------------------------------------
+     // check to see if the file exists
+     // ----------------------------------------------------------------------
+@@ -1065,7 +1036,7 @@
+         return NULL;
+     }
+ 
+-    return AddLiveStream( sStorageGroup, metadata->GetFilename(),
++    return AddLiveStream( "Videos", metadata->GetFilename(),
+                           metadata->GetHost(), nMaxSegments, nWidth,
+                           nHeight, nBitrate, nAudioBitrate, nSampleRate );
+ }
