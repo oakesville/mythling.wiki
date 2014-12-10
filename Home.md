@@ -13,7 +13,7 @@
        (Note: this step is needed on any mythfrontend boxes where mythling frontend playback is desired).
      - Storage Groups:
        - You probably want the *Videos* storage group.  Without this, in order for Mythling to stream videos
-         the following pull request is needed on top of MythTV fixes/0.27: https://github.com/MythTV/mythtv/pull/84,
+         this pull request is needed on top of MythTV fixes/0.27: https://github.com/MythTV/mythtv/pull/84,
          or apply [this patch](content.cpp.patch).
        - For artwork to display in Mythling you need at least one of the artwork storage
          groups to be configured (*Coverart*, *Fanart*, *Banners*, *Screenshots*)
