@@ -18,18 +18,16 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
      master branch: `https://github.com/oakesville/mythling.git`
    - Eclipse:
        - Open the Git Repositories view in Eclipse (Window > Show View > Other > Git > Git Repositories).
-       - Right-click in Git Repositories view and select "Paste Repository Path or URI".
-       - Click through the Git Clone wizard, accepting the defaults unless you're a contributor and
-         you want non-anonymous access, or the local repository path is not correct.
+       - Right-click in Git Repositories view select "Paste Repository Path or URI".  On the last page of the
+         wizard, check the box that says "Import all existing projects after clone finishes".
    - Android Studio:
-       - From the menu: VCS > Checkout from Version Control > GitHub.  Enter the repository URL in the
-         Clone Repository dialog. 
+       - From the menu: VCS > Checkout from Version Control > GitHub. 
 
 <a name="build_and_run"/>
 ###Build and Run
 1. Build the project.
    - Eclipse:
-       - To make getting started easy, we've committed the Eclipse .project and .classpath files.
+       - To make things easy, we've committed the Eclipse .project and .classpath files.
          The settings in these files allow the mythling directory on the file system to be imported as
          as an Eclipse project.
        - If you've got Eclipse autobuild enabled, the project will have already been built;
@@ -49,11 +47,11 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    - Connect your device to a USB port on the PC where you're running Eclipse.  (Some
      Samsung devices require their Kies PC software for USB connectivity.
      Other manufacturers may require their own specialized installations.)
-     Eclipse: 
-       - Right click on the mythling project in Package Explorer view and select
-         Debug As > Android Application.
-     Android Studio:
-       - From the menu: Run > Debug mythling, or type shift-f9.
+       - Eclipse: 
+           - Right click on the mythling project in Package Explorer view and select
+             Debug As > Android Application.
+       - Android Studio:
+           - From the menu: Run > Debug mythling, or type shift-f9.
    - Find and select your device under "Choose a running device".  
      (If you don't have a device or want to test a different profile
      you can create an [Android Virtual Device](https://developer.android.com/tools/devices)
