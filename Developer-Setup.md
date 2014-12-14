@@ -47,11 +47,11 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    - Connect your device to a USB port on the PC where you're running Eclipse.  (Some
      Samsung devices require their Kies PC software for USB connectivity.
      Other manufacturers may require their own specialized installations.)
-       - Eclipse: 
-           - Right click on the mythling project in Package Explorer view and select
-             Debug As > Android Application.
-       - Android Studio:
-           - From the menu: Run > Debug mythling, or type shift-f9.
+   - Eclipse: 
+       - Right click on the mythling project in Package Explorer view and select
+         Debug As > Android Application.
+   - Android Studio:
+       - From the menu: Run > Debug mythling, or type shift-f9.
    - Find and select your device under "Choose a running device".  
      (If you don't have a device or want to test a different profile
      you can create an [Android Virtual Device](https://developer.android.com/tools/devices)
