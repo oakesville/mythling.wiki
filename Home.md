@@ -28,7 +28,7 @@
 ###Mythling Setup
 ####Install & Configure Mythling
    1. Download Mythling from the Play Store:<br/>
-      https://play.google.com/apps/testing/com.oakesville.mythling
+      https://play.google.com/store/apps/details?id=com.oakesville.mythling
    2. Walk through the screenshots in the setup guide.  These are accessible from within the app via the
       Help option, or online at:
       http://oakesville.github.io/mythling/help.html
