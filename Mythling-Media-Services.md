@@ -4,9 +4,8 @@ in the [MythTV Services API](http://www.mythtv.org/wiki/Services_API), like Musi
 listings and a Search function.  Retrieving media lists is faster in Mythling
 when it uses these specialized services, because the results come pre-organized in
 the way the app uses them, and all sorting/filtering takes place on the server (actually 
-in the database).  Mythling services overlap only a fraction of MythTV services, and
-are not a substitute by any means.  For example, Mythling services do not perform the
-heavy lifting involved in actually transcoding and streaming content.
+in the database).  Mythling services overlap only a fraction of MythTV services.  
+For example, Mythling services do not provide any transcoding or streaming of content.
 
 ###Contents
 [Setup](#user-content-setup)<br/>
