@@ -10,10 +10,10 @@
    1. If you build from source, for HLS transcoding you must successfully set<br/>`--enable-libx264`.
    2. Run mythtv-setup on the backend server you want to stream from.
      - Under General settings make sure your IP address(es) are not set to 127.0.0.1.
-       (Note: this step is needed on any mythfrontend boxes where mythling frontend playback is desired).
+       (Note: this step is also needed on any mythfrontend boxes where mythling frontend playback is desired).
      - Storage Groups:
        - You probably want the *Videos* storage group.  Without it, in order for Mythling to stream videos
-         this pull request is needed on top of MythTV fixes/0.27: https://github.com/MythTV/mythtv/pull/84
+         the following pull request is needed on top of MythTV fixes/0.27: https://github.com/MythTV/mythtv/pull/84
          (or apply [this patch](content.cpp.patch)).
        - For artwork to display in Mythling you need at least one of the artwork storage
          groups to be configured (*Coverart*, *Fanart*, *Banners*, *Screenshots*)
