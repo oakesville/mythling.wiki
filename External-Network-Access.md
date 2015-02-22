@@ -34,7 +34,8 @@ The steps for setting up digest authentication and proxying are as follows:
    `sudo htdigest -c /etc/httpd/conf/httpd-passwords MythTV <user>`
 3. Configure Apache proxying with digest authentication for the desired MythTV services.[*](#user-content-disclaimer)
    - In Apache 2.4 this can be accomplished by adding a proxy.conf file in the
-   directory /etc/httpd/conf.modules.d with the following content:
+   directory /etc/httpd/conf.modules.d with the following content (note: the ProxyPass paths must be set exactly as
+   illustrated until https://github.com/oakesville/mythling/issues/11 is implemented):
      ```
      <IfModule mod_proxy.c>
      ProxyRequests Off
