@@ -8,7 +8,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 ###Installation
 Until Mythling has been fully tested and submitted as a Fire TV app, it won't be available
 through the regular Amazon.com site.  In the meantime, here are the two options for installing
-Mythling on Fire TV. 
+Mythling on Fire TV.
+
 1. Live App Testing
 This is the preferred option as it uses Amazon's real-world production distribution mechanism.
 It requires that you enroll in the Live App Testing group for Mythling.
