@@ -31,20 +31,20 @@ Sideloading is more complicated because it requires you to download and install 
   - Download the APK from GitHub:
     - https://github.com/oakesville/mythling/raw/rel-1.2/mythling.apk
   - Enable APK Installation in Fire TV:
-    - From the Fire TV home screen, select Settings.
+    - From the Fire TV main screen, select Settings.
     - Go to System > Developer Options.
     - Enable both ADB Debugging and Apps From Unknown Sources.
     - Go to System > About > Network, and note your Fire TV's IP address.
   - Install through ADB:
     - Install the Android SDK:  
-      https://developer.android.com/sdk/index.html
+      https://developer.android.com/sdk/installing/index.html
     - Follow Amazon's instructions for connecting through ADB:  
       https://developer.amazon.com/appsandservices/solutions/devices/fire-tv/docs/connecting-adb
     - Follow these instructions under Installing Your App (Command Line):  
       https://developer.amazon.com/appsandservices/solutions/devices/fire-tv/docs/installing-and-running-your-app#Installing%20Your%20App%20%28Command%20Line%29
   - Run Mythling on Fire TV:
-    - From the main screen, select Settings > Applications, and find Mythling.
-    - Select Launch Application.
+    - From the main screen, select Settings > Applications > Manage Installed Applications.
+    - Find Mythling and select Launch Application.
     - Have fun!  Feedback through [mythling-users](https://groups.google.com/forum/?hl=en#!forum/mythling-users) is appreciated.
 
 ####3. Developer Setup
@@ -54,8 +54,13 @@ Use this method if you'd like to debug Mythling on Fire TV.
 
 <a name="external_video_players"/>
 ###External Video Players
-Mythling's built-in video player uses the standard Fire TV media player, which does not support streaming raw MPEG-2 content.
-This means you're forced to choose the "Transcode to HLS" option on 
+Mythling's built-in video playback uses the standard Fire TV media player, which does not support streaming raw MPEG-2 content.
+This means you're forced to choose the "Transcode to HLS" option on the playback dialog for MPEG-2 files.  It's nice to avoid
+transcoding if possible for the following reasons:
+  - Transcoding consumes CPU and disk resources on your MythTV backend server.
+  - Just-in-time transcoding can cause playback lags, especially with underpowered backends.
+  - HLS streams cannot be seeked or bookmarked in the default media player. 
+
 
 ####[VLC](http://www.videolan.org/vlc/index.html)
      
