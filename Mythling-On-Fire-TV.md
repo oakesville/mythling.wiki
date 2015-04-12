@@ -1,13 +1,13 @@
-Build Mythling from GitHub-hosted source, and run this local build on your device.
+Install and run Mythling on Fire TV.
 
 ###Contents
 [Installation](#user-content-installation)<br/>
-[External Players](#user-content-external_players)<br/>  
+[External Video Players](#user-content-external_video_players)<br/>  
 
 <a name="installation"/>
 ###Installation
 Until Mythling has been fully tested and submitted as a Fire TV app, it won't be available
-through the regular Amazon.com site.  In the meantime, here are the three options for installing
+through the regular Amazon.com site.  In the meantime, here are three options for installing
 Mythling on Fire TV.
 
 ####1. Live App Testing
@@ -48,12 +48,15 @@ Sideloading is more complicated because it requires you to download and install 
     - Have fun!  Feedback through [mythling-users](https://groups.google.com/forum/?hl=en#!forum/mythling-users) is appreciated.
 
 ####3. Developer Setup
-Use this method if you'd like to debug Mytling on Fire TV.
+Use this method if you'd like to debug Mythling on Fire TV.
   - Setup your development environment and follow the steps under Running on Fire TV:   
     - [[Developer Setup]]
 
-<a name="external_players"/>
-###External Players
-1. [VLC](http://www.videolan.org/vlc/index.html)
+<a name="external_video_players"/>
+###External Video Players
+Mythling's built-in video player uses the standard Fire TV media player, which does not support streaming raw MPEG-2 content.
+This means you're forced to choose the "Transcode to HLS" option on 
+
+####[VLC](http://www.videolan.org/vlc/index.html)
      
-2. [Kodi](http://kodi.tv/)
+####[Kodi](http://kodi.tv/)
