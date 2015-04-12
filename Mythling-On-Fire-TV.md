@@ -17,8 +17,8 @@ It requires that you enroll in the Live App Testing group for Mythling.
     - Anyone interested can sign-up for Live App Testing by simply posting a message to the mythling-users
       group asking to be enrolled:  
       https://groups.google.com/forum/?hl=en#!forum/mythling-users  
-    - Note: Unfortunately to receive a Live App Testing invitation you must opt in to Amazon Marketplace Communications.
-      To do this Log on to Amazon and go to My Account and click on E-Mail Preferences and Notifications under Settings.
+    - Note: Unfortunately to receive a Live App Testing invite you must opt in to Amazon Marketplace Communications.
+      To do this, log on to Amazon and go to My Account and click on E-Mail Preferences and Notifications under Settings.
   - Once you've received the invitation:
     - Click on the link to the Amazon website for your locale.
     - On Amazon click "Get now with 1-Click".  
@@ -47,7 +47,10 @@ Sideloading is more complicated because it requires you to download and install 
     - Select Launch Application.
     - Have fun!  Feedback through [mythling-users](https://groups.google.com/forum/?hl=en#!forum/mythling-users) is appreciated.
 
-####2. Developer Setup
+####3. Developer Setup
+Use this method if you'd like to debug Mytling on Fire TV.
+  - Setup your development environment and follow the steps under Running on Fire TV:   
+    - [[Developer Setup]]
 
 <a name="external_players"/>
 ###External Players
