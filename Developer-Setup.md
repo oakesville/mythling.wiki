@@ -3,6 +3,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 ###Contents
 [IDE Setup](#user-content-ide_setup)<br/>
 [Build and Run](#user-content-build_and_run)<br/>  
+[Running on Fire TV](#user-content-running_on_fire_tv)<br/>
 
 <a name="ide_setup"/>
 ###IDE Setup
@@ -10,7 +11,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html)
    or [Android Studio](http://developer.android.com/tools/studio/index.html).
    - Mythling specifies a compilation target SDK of `android-19`, so to compile
-     you'll need to install Android 4.4.2 (which can be done through the 
+     you'll need to install at least Android 4.4.2 (which can be done through the 
      [Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html)).
 
 2. Get the source code.
@@ -60,5 +61,13 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
      code and evaluate variables.  A good place to start with a breakpoint is in
      MainActivity.refresh().  
      
-
+<a name="running_on_fire_tv"/>
+###Running on Fire TV
+1. Connect through ADB to your Fire TV device:
+   - Follow these instructions from Amazon:  
+     https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb
+        
+2. Install through Eclipse:
+   - Follow Amazon's instructions under Installing and Running Your App (Eclipse):  
+     https://developer.amazon.com/appsandservices/solutions/devices/fire-tv/docs/installing-and-running-your-app   
 
