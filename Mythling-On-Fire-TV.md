@@ -13,9 +13,9 @@ Mythling on Fire TV.
 1. Live App Testing
 This is the preferred option as it uses Amazon's real-world production distribution mechanism.
 It requires that you enroll in the Live App Testing group for Mythling.
-  - To enroll in Live App Testing:
+  - To enroll in Live App Testing:  
   Anyone interested can sign-up for Live App Testing by simply posting a message to mythling-users
-  asking to be enrolled: https://groups.google.com/forum/?hl=en#!forum/mythling-users
+  asking to be enrolled: https://groups.google.com/forum/?hl=en#!forum/mythling-users  
   Note: Unfortunately to receive a Live App Testing invitation you must opt in to Amazon Marketplace Communications.
   To do this Log on to Amazon and go to My Account and click on E-Mail Preferences and Notifications under Settings.
   - Once you've received the invitation:
