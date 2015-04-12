@@ -75,7 +75,8 @@ The only drawback to VLC is that it currently doesn't support bookmarks and seek
 ####[Kodi](http://kodi.tv/)
 Kodi is a very powerful open-source media center that comes with a slick but complicated user interface.  It's not available
 through the Amazon store, so its APK must be installed through sideloading.  Kodi does support bookmarks, and seeking is pretty solid.
-Annoyances with Kodi include nonstandard back button handling button so that quitting playback requires five button presses.
+Annoyances with Kodi include nonstandard back button handling button so that quitting playback requires five button presses.  Also,
+Kodi's APK is very large (about 4 times the size of VLC's), so it takes up a lot of real estate.
   - Download the Kodi APK for Android ARM CPUs:
     - http://kodi.tv/download/
   - Install Kodi through Sideloading:
