@@ -59,9 +59,25 @@ This means you're forced to choose the "Transcode to HLS" option on the playback
 transcoding if possible for the following reasons:
   - Transcoding consumes CPU and disk resources on your MythTV backend server.
   - Just-in-time transcoding can cause playback lags, especially with underpowered backends.
-  - HLS streams cannot be seeked or bookmarked in the default media player. 
-
+  - HLS streams cannot be seeked or bookmarked in the default media player.
+GitHub (Issue #41)[https://github.com/oakesville/mythling/issues/41] proposes adding built-in MPEG-2 decoding ability to Mythling.
+In the meantime for MPEG-2 content you may want to consider using an external video player.  The external players listed below provide 
+hardware-based MPEG-2 decoding on Fire TV, so they support direct streaming of raw files.  To enable external players
+in Mythling go to Network/Playback settings and under Video Player switch from Built-In to External App. 
 
 ####[VLC](http://www.videolan.org/vlc/index.html)
+VLC is an open source player with excellent codec support and is easy to install since it's available in the Amazon store.
+The only drawback to VLC is that it currently doesn't support bookmarks and seeking/fast-forward is problematic.
+  - Install VLC from the Amazon Store:
+    - From the Fire TV main screen select Search.
+    - Using text or voice search find and install VLC.
      
 ####[Kodi](http://kodi.tv/)
+Kodi is a very powerful open-source media center that comes with a slick but complicated user interface.  It's not available
+through the Amazon store, so its APK must be installed through sideloading.  Kodi does support bookmarks, and seeking is pretty solid.
+Annoyances with Kodi include nonstandard back button handling button so that quitting playback requires five button presses.
+  - Download the Kodi APK for Android ARM CPUs:
+    - http://kodi.tv/download/
+  - Install Kodi through Sideloading:
+    - http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Fire_TV
+    
