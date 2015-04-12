@@ -14,8 +14,8 @@ Mythling on Fire TV.
 This is the preferred option as it uses Amazon's real-world production distribution mechanism.
 It requires that you enroll in the Live App Testing group for Mythling.
   - To enroll in Live App Testing:  
-    - Anyone interested can sign-up for Live App Testing by simply posting a message to mythling-users
-      asking to be enrolled:  
+    - Anyone interested can sign-up for Live App Testing by simply posting a message to the mythling-users
+      group asking to be enrolled:  
       https://groups.google.com/forum/?hl=en#!forum/mythling-users  
     - Note: Unfortunately to receive a Live App Testing invitation you must opt in to Amazon Marketplace Communications.
       To do this Log on to Amazon and go to My Account and click on E-Mail Preferences and Notifications under Settings.
@@ -27,6 +27,9 @@ It requires that you enroll in the Live App Testing group for Mythling.
     - Have fun!  Feedback through mythling-users is appreciated.
 
 ####2. Sideload
+Sideloading is more complicated because it requires that you build Mythling from source.
+  - Set up your Mythling development environment:
+    - [[Developer Setup]] 
 
 <a name="external_players"/>
 ###External Players
