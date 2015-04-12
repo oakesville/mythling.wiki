@@ -2,7 +2,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 
 ###Contents
 [IDE Setup](#user-content-ide_setup)<br/>
-[Build and Run](#user-content-build_and_run)<br/>  
+[Build and Run](#user-content-build_and_run)<br/>
 [Running on Fire TV](#user-content-running_on_fire_tv)<br/>
 
 <a name="ide_setup"/>
