@@ -60,7 +60,7 @@ transcoding if possible for the following reasons:
   - Transcoding consumes CPU and disk resources on your MythTV backend server.
   - Just-in-time transcoding can cause playback lags, especially with underpowered backends.
   - HLS streams cannot be seeked or bookmarked in the default media player.
-GitHub (Issue #41)[https://github.com/oakesville/mythling/issues/41] proposes adding built-in MPEG-2 decoding ability to Mythling.
+  GitHub (Issue #41)[https://github.com/oakesville/mythling/issues/41] proposes adding built-in MPEG-2 decoding ability to Mythling.
 In the meantime for MPEG-2 content you may want to consider using an external video player.  The external players listed below provide 
 hardware-based MPEG-2 decoding on Fire TV, so they support direct streaming of raw files.  To enable external players
 in Mythling go to Network/Playback settings and under Video Player switch from Built-In to External App.
