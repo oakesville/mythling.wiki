@@ -64,7 +64,7 @@ GitHub (Issue #41)[https://github.com/oakesville/mythling/issues/41] proposes ad
 In the meantime for MPEG-2 content you may want to consider using an external video player.  The external players listed below provide 
 hardware-based MPEG-2 decoding on Fire TV, so they support direct streaming of raw files.  To enable external players
 in Mythling go to Network/Playback settings and under Video Player switch from Built-In to External App.
-  - Note: While MPEG-2 playback works fine on a regular Fire TV box, users have reported performance issues on Fire TV Stick.
+  - **Note:** While MPEG-2 playback works fine on a regular Fire TV box, users have reported performance issues on Fire TV Stick.
 
 ####[VLC](http://www.videolan.org/vlc/index.html)
 VLC is an open source player with excellent codec support and is easy to install since it's available in the Amazon store.
