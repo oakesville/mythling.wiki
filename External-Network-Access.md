@@ -60,6 +60,7 @@ The steps for setting up digest authentication and proxying are as follows:
      ProxyPass /Status http://localhost:6544/Status
      ProxyPass /Video http://localhost:6544/Video
      ProxyPass /StorageGroup http://localhost:6544/StorageGroup
+     ProxyPass /mythling-epg http://localhost:6544/mythling-epg
      ```
     - Test proxy access and authentication in your browser:<br/>
     `http://<server_ip>/Status/GetStatus`<br/>
