@@ -49,7 +49,7 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     <pre>
     <link rel="stylesheet" href="css/mythling.css"> 
     <link rel="stylesheet" href="css/my-mythling.css"
-    ```</pre>
+    </pre>
     Make sure you follow the filename convention &lt;something>-mythling.css, or else the slot-width, row-height, header-height and label-width
     classes will not be recognized by mythling-epg's javascript.
   - **Zoom** - To maximize scrolling performance, Mythling EPG is not user-scalable on mobile browsers.  However, you can adjust the fixed scale by modifying
