@@ -26,24 +26,25 @@ There are a number of user options that Mythling EPG supports.  These can be pas
 app they can be set through the Program Guide settings screen.  The mythling-epg stylesheet can also be customized.
   
 ####Parameters
-  - **startTime** - The ISO-formatted start time for MythTV guide data.  Defaults to the present client time.
+  - **startTime** - ISO-formatted start time for MythTV guide data.  Defaults to the present client time.
     - ```startTime=2015-07-12T06:00:00.000Z```
-  - *guideInterval* - Hours to retrieve when more data is needed (i.e. when scrolling right).  Default is 12 hours.
+  - **guideInterval** - Hours to retrieve when more data is needed (i.e. when scrolling right).  Default is 12 hours.
     - ```guideInterval=24```
-  - bufferSize - As scrolling approaches the end of available data, retrieval will be triggered to keep this many screen widths available to the right.  Default is 8.
+  - **bufferSize** - As scrolling approaches the end of available data, retrieval will be triggered to keep this many screen widths available to the right.  Default is 8.
     - ```bufferSize=6```  
-  - guideHistory - Hours to retrieve prior to start time.  Must be less than guideInterval.  Defaults to zero.
+  - **guideHistory** - Hours to retrieve prior to start time.  Must be less than guideInterval.  Defaults to zero.
     - ```guideHistory=2```
-  - channelGroupId - ID of the MythTV Channel Group for listings display.  Defaults to 0, which means all channels.
+  - **channelGroupId** - ID of the MythTV Channel Group for listings display.  Defaults to 0, which means all channels.
     - ```channelGroupId=1```
-  - mythlingServices - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster.  Defaults to false.
+  - **mythlingServices** - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster.  Defaults to false.
     - ```mythlingServices=true```
-  - demoMode - Loads data from JSON files on the server, as in the [mythling-epg Demo](http://oakesville.github.io/mythling/epg/guide.html?demoMode=true&startTime=2015-07-12T06:00:00.000Z&guideInterval=24).  Defaults to false.
+  - **demoMode** - Loads data from JSON files on the server, as in the [mythling-epg Demo](http://oakesville.github.io/mythling/epg/guide.html?demoMode=true&startTime=2015-07-12T06:00:00.000Z&guideInterval=24).  Defaults to false.
     - ```demoMode=true```
-  - revertLabelsToFixed - Some mobile browsers may give a better experience if the headers and channel label elements revert to CSS position="fixed".  Value is in ms.  Default is zero, meaning no reversion.
+  - **revertLabelsToFixed** - Some mobile browsers may give a better experience if the headers and channel label elements revert to CSS position="fixed".  Value is in ms.  Default is zero, meaning no reversion.
     - ```revertLabelsToFixed=500```
   
 ####Stylesheet
-  - mythling.css  
+  - mythling.css
+  - scale
   - icons
   - header height
