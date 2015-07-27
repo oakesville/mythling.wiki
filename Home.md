@@ -19,6 +19,9 @@
          groups to be configured (*Coverart*, *Fanart*, *Banners*, *Screenshots*)
        - Create a *Streaming* storage group if you want HLS transcode output directed somewhere other
          than the default (~/.mythtv/tmp/hls).
+     - To support the *Record & Transcode* menu option in [[Mythling EPG]]:
+       - General > Allow transcoding jobs
+       - Recording Profiles > (Selected Recorder) > (Default Profile) > Enable auto-transcode after recording
    3. Test [MythTV Service](http://www.mythtv.org/wiki/Services_API) access.  With your mythbackend running:
      - http://backendip:6544/Status/GetStatus
    4. To play music on a frontend using Mythling, enable [Frontend Control Socket](http://www.mythtv.org/wiki/Frontend_control_socket):
