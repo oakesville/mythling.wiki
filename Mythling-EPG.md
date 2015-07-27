@@ -27,7 +27,7 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
   
 ####Parameters
   - startTime - The ISO-formatted start time for MythTV guide data.  Defaults to the present client time.
-    - ```startTime=2015-07-12T06:00:00.000Z```
+    ```startTime=2015-07-12T06:00:00.000Z```
   - two - this is two
   
 ####Stylesheet
