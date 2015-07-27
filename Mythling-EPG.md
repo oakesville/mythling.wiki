@@ -4,6 +4,7 @@ A streamlined, mobile-first program guide for MythTV.
 [Installation](#user-content-installation)<br/>
 [Customization](#user-content-customization)<br/>
 [Record & Transcode](#user-content-record-and-transcode)<br/>
+[MythTV 0.28 Features](#user-content-mythtv-028)<br/>
 
 <a name="installation"/>
 ###Installation
@@ -14,7 +15,7 @@ so that you can access it from your desktop PC or iOS device.  Or you may want t
 outside of Mythling, you can configure the Android app to also use your hosted EPG.
 
 ####Instructions for hosting outside of Mythling:
-  - You need MythTV 0.27 or later. The easiest way to host Mythling EPG is to use MythTV's built-in web server.
+  - You need MythTV 0.27 or later (see [below](#user-content-mythtv-028)). The easiest way to host Mythling EPG is to use MythTV's built-in web server.
   - Download the [distribution zip file](http://oakesville.github.io/mythling/epg/) and unpack the distribution zip file into the 
     root directory of your backend's built-in web server.  On Fedora Linux the root directory is as follows:
     - /usr/share/mythtv/html (for pre-packaged MythTV installations)
@@ -35,7 +36,7 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     - ```bufferSize=6```  
   - **guideHistory** - Hours to retrieve prior to start time.  Must be less than guideInterval.  Defaults to zero.
     - ```guideHistory=2```
-  - **channelGroupId** - ID of the MythTV Channel Group for listings display.  Defaults to 0, which means all channels.
+  - **channelGroupId** - ID of the MythTV Channel Group for listings display.  Requires MythTV 0.28 or the *mythlingServices* parameter.  Defaults to 0, which means all channels.
     - ```channelGroupId=1```
   - **mythlingServices** - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster.  Defaults to false.  In Mythling settings this is under Connections rather than Program Guide.
     - ```mythlingServices=true```
@@ -69,4 +70,13 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
   Profile and the Autodetect Transcoder.  To configure these, set the following in mythtv-setup:
   - General > Allow transcoding jobs
   - Recording Profiles > (Selected Recorder) > (Default Profile) > Enable auto-transcode after recording
+  
+<a name="mythtv-028"/>
+###MythTV 0.28 Features
+  Some features in Mythling EPG only work with [MythTV 0.28](https://www.mythtv.org/wiki/Release_Notes_-_0.28).
+  These include Search, Cast Display and Channel Groups, as well as the Don't Record and Never Record menu options.
+  
+  Also, apparently HTTP Digest authentication support is targeted for MythTV 0.28's built-in web server:
+  https://www.mythtv.org/wiki/WebFrontend.
+  If this comes to pass, it will significantly simplify Mythling [[External Network Access]] setup.  Stay tuned. 
   
