@@ -66,7 +66,7 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
   Mythling EPG is not intended as a replacement for the full-blown recording rules editors in MythTV's WebFrontend and MythWeb.
   Instead, its focus is on simplicity and mobile-friendliness.  An example of this approach is the *Record & Transcode* menu option.
   This is meant to provide an easy way to schedule a recording and subsequent transcode job.  It always uses MythTV's Default Recording
-  Profile and the Autodetect Transcoder for this operation.  To configure these, set the following in mythtv-setup:
+  Profile and the Autodetect Transcoder.  To configure these, set the following in mythtv-setup:
   - General > Allow transcoding jobs
   - Recording Profiles > (Selected Recorder) > (Default Profile) > Enable auto-transcode after recording
   
