@@ -26,9 +26,9 @@ There are a number of user options that Mythling EPG supports.  These can be pas
 app they can be set through the Program Guide settings screen.  The mythling-epg stylesheet can also be customized.
   
 ####Parameters
-  - startTime - The ISO-formatted start time for MythTV guide data.  Defaults to the present client time.
+  - **startTime** - The ISO-formatted start time for MythTV guide data.  Defaults to the present client time.
     - ```startTime=2015-07-12T06:00:00.000Z```
-  - guideInterval - Hours to retrieve when more data is needed (i.e. when scrolling right).  Default is 12 hours.
+  - *guideInterval* - Hours to retrieve when more data is needed (i.e. when scrolling right).  Default is 12 hours.
     - ```guideInterval=24```
   - bufferSize - As scrolling approaches the end of available data, retrieval will be triggered to keep this many screen widths available to the right.  Default is 8.
     - ```bufferSize=6```  
