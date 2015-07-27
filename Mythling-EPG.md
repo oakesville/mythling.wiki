@@ -61,7 +61,7 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     considered experimental.
   - **Channel Icons** - TODO: provide an example of a modified guide.html and my-mythling-css to show channel icons instead of numbers.
   
-<a name="record=and-transcode"/>
+<a name="record-and-transcode"/>
 ###Record & Transcode
   Mythling EPG is not intended as a replacement for the full-blown recording rules editors in MythTV's WebFrontend and MythWeb.
   Instead, its focus is on simplicity and mobile-friendliness.  An example of this approach is the *Record & Transcode* menu option.
