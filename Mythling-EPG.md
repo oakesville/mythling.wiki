@@ -53,9 +53,11 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     classes will not be recognized by mythling-epg's javascript.
   - **Zoom** - To maximize scrolling performance, Mythling EPG is not user-scalable on mobile browsers.  However, you can adjust the fixed scale by modifying
     the *viewport* meta tag in guide.html.  For example to set zoom at 150% you'd use the following:<br>
-    <pre style="white-space:nowrap">
+    <div style="white-space:nowrap;">
+    <pre>
     &lt;meta name="viewport" content="width=device-width,initial-scale=1.5,user-scalable=no"> 
     </pre>
+    </div>
     The Mythling app injects this automatically according to the Program Guide Zoom setting; however, the Android WebView seems to ignore this setting so it's
     considered experimental.
   - **Channel Icons** - TODO: provide an example of a modified guide.html and my-mythling-css to show channel icons instead of numbers.
