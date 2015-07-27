@@ -45,7 +45,7 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
   
 ####Look-And-Feel
   - **Stylesheets** - You can customize all Mythling style classes without need to modify [mythling.css](https://github.com/oakesville/mythling-epg/blob/master/css/mythling.css).
-    Simply drop in your own stylesheet to your hosted mythling location and update guide.html to reference it *after* mythling.css:
+    Simply drop in your own stylesheet to your hosted mythling location and update guide.html to reference it *after* mythling.css:<br>
     <pre>
     &lt;link rel="stylesheet" href="css/mythling.css"> 
     &lt;link rel="stylesheet" href="css/my-mythling.css">
@@ -53,8 +53,9 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     classes will not be recognized by mythling-epg's javascript.
   - **Zoom** - To maximize scrolling performance, Mythling EPG is not user-scalable on mobile browsers.  However, you can adjust the fixed scale by modifying
     the *viewport* meta tag in guide.html.  For example to set zoom at 150% you'd use the following:<br>
-    <pre>
+    <pre style="white-space:nowrap">
     &lt;meta name="viewport" content="width=device-width,initial-scale=1.5,user-scalable=no"> 
-    </pre>  The Mythling app injects this automatically according to the Program Guide Zoom setting; however, the Android WebView seems to ignore this setting so it's
+    </pre>
+    The Mythling app injects this automatically according to the Program Guide Zoom setting; however, the Android WebView seems to ignore this setting so it's
     considered experimental.
   - **Channel Icons** - TODO: provide an example of a modified guide.html and my-mythling-css to show channel icons instead of numbers.
