@@ -32,17 +32,23 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     - ```startTime=2015-07-12T06:00:00.000Z```
   - **guideInterval** - Hours to retrieve when more data is needed (i.e. when scrolling right).  Default is 12 hours.
     - ```guideInterval=24```
-  - **bufferSize** - As scrolling approaches the end of available data, retrieval will be triggered to keep this many screen widths available to the right.  Default is 8.
+  - **bufferSize** - As scrolling approaches the end of available data, retrieval will be triggered to keep this many screen widths available to the right.  
+    Default is 8.
     - ```bufferSize=6```  
   - **guideHistory** - Hours to retrieve prior to start time.  Must be less than guideInterval.  Defaults to zero.
     - ```guideHistory=2```
-  - **channelGroupId** - ID of the MythTV Channel Group for listings display.  Requires MythTV 0.28 or the *mythlingServices* parameter.  Defaults to 0, which means all channels.
+  - **channelGroupId** - ID of the MythTV Channel Group for listings display.  Requires MythTV 0.28 or the *mythlingServices* parameter.  
+    Defaults to 0, which means all channels.
     - ```channelGroupId=1```
-  - **mythlingServices** - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster.  Defaults to false.  In Mythling settings this is under Connections rather than Program Guide.
+  - **mythlingServices** - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster, but requires that 
+    mythling-epg be [proxied through Apache](External-Network-Access#user-content-apache_http_proxy)
+    so it's available on the same host/port as Mythling services.  Defaults to false.  In Mythling settings this is under Connections rather than Program Guide.
     - ```mythlingServices=true```
-  - **demoMode** - Loads data from JSON files on the server, as in the [Mythling EPG Demo](http://oakesville.github.io/mythling/epg/guide.html?demoMode=true&startTime=2015-07-12T06:00:00.000Z&guideInterval=24).  Defaults to false.
+  - **demoMode** - Loads data from JSON files on the server, as in the [Mythling EPG Demo](http://oakesville.github.io/mythling/epg/guide.html?demoMode=true&startTime=2015-07-12T06:00:00.000Z&guideInterval=24).  
+    Defaults to false.
     - ```demoMode=true```
-  - **revertLabelsToFixed** - Some mobile browsers may give a better experience if the headers and channel label elements revert to CSS position="fixed".  Value is in ms.  Default is zero, meaning no reversion.
+  - **revertLabelsToFixed** - Some mobile browsers may give a better experience if the headers and channel label elements revert to CSS position="fixed".  
+    Value is in ms.  Default is zero, meaning no reversion.
     - ```revertLabelsToFixed=500```
   
 ####Look-And-Feel
@@ -77,6 +83,6 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
   These include Search, Cast Display and Channel Groups, as well as the Don't Record and Never Record menu options.
   
   Also, apparently HTTP Digest authentication support is targeted for MythTV 0.28's built-in web server:
-  https://www.mythtv.org/wiki/WebFrontend.
+  https://www.mythtv.org/wiki/WebFrontend.<br>
   If this comes to pass, it will significantly simplify Mythling [[External Network Access]] setup.  Stay tuned. 
   
