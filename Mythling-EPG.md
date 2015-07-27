@@ -23,7 +23,7 @@ outside of Mythling, you can configure the Android app to also use your hosted E
 <a name="customization"/>
 ###Customization
 There are a number of user options that Mythling EPG supports.  These can be passed as standard URL parameters from the browser, or in the Mythling
-app they can be set through the Program Guide settings screen.  The mythling-epg stylesheet can also be customized.
+app they can be set through the Program Guide settings screen.  The mythling-epg look-and-feel can also be customized through stylesheets.
   
 ####Parameters
   - **startTime** - ISO-formatted start time for MythTV guide data.  Defaults to the present client time.
@@ -36,15 +36,27 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     - ```guideHistory=2```
   - **channelGroupId** - ID of the MythTV Channel Group for listings display.  Defaults to 0, which means all channels.
     - ```channelGroupId=1```
-  - **mythlingServices** - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster.  Defaults to false.
+  - **mythlingServices** - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster.  Defaults to false.  In Mythling settings this is under Connections rather than Program Guide.
     - ```mythlingServices=true```
-  - **demoMode** - Loads data from JSON files on the server, as in the [mythling-epg Demo](http://oakesville.github.io/mythling/epg/guide.html?demoMode=true&startTime=2015-07-12T06:00:00.000Z&guideInterval=24).  Defaults to false.
+  - **demoMode** - Loads data from JSON files on the server, as in the [Mythling EPG Demo](http://oakesville.github.io/mythling/epg/guide.html?demoMode=true&startTime=2015-07-12T06:00:00.000Z&guideInterval=24).  Defaults to false.
     - ```demoMode=true```
   - **revertLabelsToFixed** - Some mobile browsers may give a better experience if the headers and channel label elements revert to CSS position="fixed".  Value is in ms.  Default is zero, meaning no reversion.
     - ```revertLabelsToFixed=500```
   
-####Stylesheet
-  - mythling.css
-  - scale
-  - icons
-  - header height
+####Look-And-Feel
+  - **Stylesheets** - You can customize all Mythling style classes without need to modify [mythling.css](https://github.com/oakesville/mythling-epg/blob/master/css/mythling.css).
+    Simply drop in your own stylesheet to your hosted mythling location and update guide.html to reference it *after* mythling.css:
+    ```
+    <link rel="stylesheet" href="css/mythling.css"> 
+    <link rel="stylesheet" href="css/my-mythling.css"
+    ```
+    Make sure you follow the filename convention &lt;something>-mythling.css, or else the slot-width, row-height, header-height and label-width
+    classes will not be recognized by mythling-epg's javascript.
+  - **Zoom** - To maximize scrolling performance, Mythling EPG is not user-scalable on mobile browsers.  However, you can adjust the fixed scale by modifying
+    the *viewport* meta tag in guide.html.  For example to set zoom at 150% you'd use the following:
+    ```
+    <meta name="viewport" content="width=device-width,initial-scale=1.5,user-scalable=no"> 
+    ```
+    The Mythling app injects this automatically according to the Program Guide Zoom setting; however, the Android WebView seems to ignore this setting so it's
+    considered experimental.
+  - **Channel Icons** - TODO: provide an example of a modified guide.html and my-mythling-css to show channel icons instead of numbers.
