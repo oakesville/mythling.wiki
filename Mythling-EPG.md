@@ -12,11 +12,11 @@ Mythling EPG comes embedded in the [Mythling](http://oakesville.github.io/mythli
 according to the [Setup Guide](Home), the fully-functional EPG is available through the action menu.
 However, Mythling EPG is 100% HTML5 and can also run on its own in any browser.  You may choose to host Mythling EPG outside of the app
 so that you can access it from your desktop PC or iOS device.  Or you may want to customize the source.  Either way, if you decide to host
-outside of Mythling, you can configure the Android app to also use your hosted EPG.
+outside of Mythling, you can then configure the Mythling app to also use your hosted/custom EPG.
 
 ####Instructions for hosting outside of Mythling:
   - You need MythTV 0.27 or later (see [below](#user-content-mythtv-028)). The easiest way to host Mythling EPG is to use MythTV's built-in web server.
-  - Download the [distribution zip file](http://oakesville.github.io/mythling/epg/) and unpack the distribution zip file into the 
+  - Download the [distribution zip file](http://oakesville.github.io/mythling/epg/) and unpack it into the 
     root directory of your backend's built-in web server.  On Fedora Linux the root directory is as follows:
     - /usr/share/mythtv/html (for pre-packaged MythTV installations)
     - /usr/local/share/mythtv/html (for built-from-source MythTV)
