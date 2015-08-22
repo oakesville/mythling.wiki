@@ -8,7 +8,8 @@ A streamlined, mobile-first program guide for MythTV.
 
 <a name="installation"/>
 ###Installation
-Mythling EPG comes embedded in the [Mythling](http://oakesville.github.io/mythling/) Android app.  If you've installed Mythling 
+[Mythling EPG](http://oakesville.github.io/mythling/epg/) comes embedded in the [Mythling](http://oakesville.github.io/mythling/) Android app.  
+If you've installed Mythling 
 according to the [Setup Guide](Home), the fully-functional EPG is available through the action menu.
 However, Mythling EPG is 100% HTML5 and can also run on its own in any browser.  You may choose to host Mythling EPG outside of the app
 so that you can access it from your desktop PC or iOS device.  Or you may want to customize the source.  Either way, if you decide to host
