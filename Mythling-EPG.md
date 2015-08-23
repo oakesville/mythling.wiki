@@ -78,6 +78,7 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
 ###MythTV 0.28 Features
   Some features in Mythling EPG only work with [MythTV 0.28](https://www.mythtv.org/wiki/Release_Notes_-_0.28).
   These include Search, Cast Display and Channel Groups, as well as the Don't Record and Never Record menu options.
+  **Note:** Search and Channel Groups ARE supported in MythTV 0.27 when using [[Mythling Media Services]].
   
   Also, apparently HTTP Digest authentication support is targeted for MythTV 0.28's built-in web server:
   https://www.mythtv.org/wiki/WebFrontend.<br>
