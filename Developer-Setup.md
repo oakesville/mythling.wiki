@@ -8,7 +8,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 <a name="ide_setup"/>
 ###IDE Setup
 1. You can use either [Eclipse](http://www.eclipse.org) with the 
-   Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html)
+   Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html),
    or [Android Studio](http://developer.android.com/tools/studio/index.html).
    - Mythling specifies a compilation target SDK of `android-19`, so to compile
      you'll need to install at least Android 4.4.2 (which can be done through the 
@@ -68,6 +68,10 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
      https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb
         
 2. Install through Eclipse:
-   - Follow Amazon's instructions under Installing and Running Your App (Eclipse):  
-     https://developer.amazon.com/appsandservices/solutions/devices/fire-tv/docs/installing-and-running-your-app   
+   - Follow Amazon's instructions under Installing and Running Your App (Eclipse):
+   https://developer.amazon.com/appsandservices/solutions/devices/fire-tv/docs/installing-and-running-your-app   
 
+3. Mythling EPG:
+   - It can be tedious to troubleshoot Javascript by rebuilding mythling-epg and pushing 
+     to mythling/assets.  A better way is to test in-place using the Amazon Web Tester:
+     https://developer.amazon.com/public/solutions/platforms/webapps/docs/tester.html 
