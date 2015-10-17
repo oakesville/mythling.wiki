@@ -47,6 +47,8 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     - ```demoMode=true```
   - **revertLabelsToFixed** - Some mobile browsers may give a better experience if the headers and channel label elements revert to CSS position="fixed".  Value is in ms.  Default is zero, meaning no reversion.
     - ```revertLabelsToFixed=500```
+  - **epgDebug** - Log debug output to the javascript console.  Defaults to false.
+    - ```epgDebug=true```
   
 ####Look-And-Feel
   - **Stylesheets** - You can customize all Mythling style classes without need to modify [mythling.css](https://github.com/oakesville/mythling-epg/blob/master/css/mythling.css).
