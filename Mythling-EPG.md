@@ -35,10 +35,15 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     - ```guideInterval=24```
   - **bufferSize** - As scrolling approaches the end of available data, retrieval will be triggered to keep this many screen widths available to the right.  Default is 8.
     - ```bufferSize=6```  
-  - **guideHistory** - Hours to retrieve prior to start time.  Must be less than guideInterval.  Defaults to zero.
+  - **guideHistory** - Hours to retrieve prior to start time.  Must be less than guideInterval.  Defaults to zero. (Not tested recently).
     - ```guideHistory=2```
   - **channelGroupId** - ID of the MythTV Channel Group for listings display.  Requires MythTV 0.28 or the *mythlingServices* parameter.  Defaults to 0, which means all channels.
     - ```channelGroupId=1```
+  - **showChannelIcons** - Value of true means channel icon images will be displayed instead of channel numbers and call signs.  
+    Requires [MythTV Channel Icons](https://www.mythtv.org/wiki/Channel_icons) to have been downloaded.  Defaults to false.
+    - ```showChannelIcons=true```
+  - **recordingPriority** - Specifies the global priority setting for scheduled recordings.  Defaults to 0.
+    - ```recordingPriority=10```
   - **mythlingServices** - Whether to use [[Mythling Media Services]] for guide data retrieval.  Can be much faster, but requires that 
     mythling-epg be [proxied through Apache](External-Network-Access#user-content-apache_http_proxy)
     so it's available on the same host/port as Mythling services.  Defaults to false.  In Mythling settings this is under Connections rather than Program Guide.
@@ -65,7 +70,6 @@ app they can be set through the Program Guide settings screen.  The mythling-epg
     </pre>
     The Mythling app injects this automatically according to the Program Guide Zoom setting; however, the Android WebView seems to ignore this setting so it's
     considered experimental.
-  - **Channel Icons** - TODO: provide an example of a modified guide.html and my-mythling.css to show channel icons instead of numbers.
   
 <a name="record-and-transcode"/>
 ###Record & Transcode
