@@ -53,7 +53,7 @@ Use this method if you'd like to debug Mythling on Fire TV.
     - [[Developer Setup]]
 
 <a name="external_video_players"/>
-###External Video Players
+###Video Playback Options
 Mythling's built-in video playback can be set to use LibVLC or the standard Fire TV media player.
 By default mpg and ts files are streamed raw, and the built-in LibVLC video player is used.
 To override these defaults (for example: to transcode to HLS, or to use an external app for playback),
