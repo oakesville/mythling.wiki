@@ -2,7 +2,7 @@ Install and run Mythling on Fire TV.
 
 ###Contents
 [Installation](#user-content-installation)<br/>
-[External Video Players](#user-content-external_video_players)<br/>  
+[Video Playback Options](#user-content-external_video_players)<br/>  
 
 <a name="installation"/>
 ###Installation
