@@ -27,6 +27,20 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 <a name="build_and_run"/>
 ###Build and Run
 1. Build the project.
+   - LibVLC
+       - Mythling uses LibVLC native libraries for the built-in video player, and these are not included
+         with the Git source.  To build Mythling so that it can run the LibVLC-based player, you'll need to first
+         [compile VLC for Android](https://wiki.videolan.org/AndroidCompile/) for your target device CPU.
+       - Once built, explode libvlc.aar and copy the appropriate folder from jni into mythling/libs.  For example,
+         if you're targetting armeabi-v7a, you'd copy this folder containing the native .so libraries into mythling/libs.
+   - Environment Variables:
+       - The Mythling Gradle build requires these environment variables:
+         ``` 
+         OAKESVILLE_KEYSTORE_FILE
+         OAKESVILLE_KEYSTORE_PASSWORD
+         OAKESVILLE_KEY_ALIAS
+         OAKESVILLE_KEY_PASSWORD```
+         For a non-release build you can set these to any bogus values.    
    - Eclipse:
        - To make things easy, we've committed the Eclipse .project and .classpath files.
          The settings in these files allow the mythling directory on the file system to be imported as
