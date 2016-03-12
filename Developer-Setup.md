@@ -34,12 +34,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
        - Once built, explode libvlc.aar and copy the appropriate folder from jni into mythling/libs.  For example,
          if you're targetting armeabi-v7a, you'd copy this folder containing the native .so libraries into mythling/libs.
    - Environment Variables:
-       - The Mythling Gradle build requires these environment variables:
-         ``` 
-         OAKESVILLE_KEYSTORE_FILE
-         OAKESVILLE_KEYSTORE_PASSWORD
-         OAKESVILLE_KEY_ALIAS
-         OAKESVILLE_KEY_PASSWORD```
+       - The Mythling Gradle build requires these environment variables: `OAKESVILLE_KEYSTORE_FILE, OAKESVILLE_KEYSTORE_PASSWORD
+         OAKESVILLE_KEY_ALIAS, OAKESVILLE_KEY_PASSWORD`.
          For a non-release build you can set these to any bogus values.    
    - Eclipse:
        - To make things easy, we've committed the Eclipse .project and .classpath files.
