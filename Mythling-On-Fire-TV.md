@@ -2,7 +2,7 @@ Install and run Mythling on Fire TV.
 
 ###Contents
 [Installation](#user-content-installation)<br/>
-[External Video Players](#user-content-external_video_players)<br/>  
+[Video Playback Options](#user-content-external_video_players)<br/>  
 
 <a name="installation"/>
 ###Installation
@@ -53,19 +53,17 @@ Use this method if you'd like to debug Mythling on Fire TV.
     - [[Developer Setup]]
 
 <a name="external_video_players"/>
-###External Video Players
-Mythling's built-in video playback uses the standard Fire TV media player, which does not support streaming raw MPEG-2 content.
-This means you're forced to choose the "Transcode to HLS" option on the playback dialog for MPEG-2 files.  It's nice to avoid
-transcoding if possible for the following reasons:
-  - Transcoding consumes CPU and disk resources on your MythTV backend server.
-  - Just-in-time transcoding can cause playback lags, especially with underpowered backends.
-  - HLS streams cannot be seeked or bookmarked in the default media player.
+###Video Playback Options
+Mythling's built-in video playback can be set to use LibVLC or the standard Fire TV media player.
+By default mpg and ts files are streamed raw, and the built-in LibVLC video player is used.
+To override these defaults (for example: to transcode to HLS, or to use an external app for playback),
+check the "Always Prompt for Playback Options" box under Basic Setup preferences.
 
-GitHub [Issue #41](https://github.com/oakesville/mythling/issues/41) proposes adding built-in MPEG-2 decoding ability to Mythling.
-In the meantime for MPEG-2 content you may want to consider using an external video player.  The external players listed below provide 
-hardware-based MPEG-2 decoding on Fire TV, so they support direct streaming of raw files.  To enable external players
-in Mythling go to Network/Playback settings and under Video Player switch from Built-In to External App.
   - **Note:** While MPEG-2 playback works fine on a regular Fire TV box, users have reported performance issues on Fire TV Stick.
+
+In Mythling 2.0 one of the built-in players is usually the best option since they generally support seeking,
+skipping and saving current position on exit.  However, you can also use an external player, and a couple of these
+are described below.
 
 ####[VLC](http://www.videolan.org/vlc/index.html)
 VLC is an open source player with excellent codec support and is easy to install since it's available in the Amazon store.
