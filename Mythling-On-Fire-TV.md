@@ -58,7 +58,7 @@ Use this method if you'd like to debug Mythling on Fire TV.
 For Fire TV Mythling presents a simplified setup interface.  Under the Connect settings category there's a single text box for
 entering backend host information.  Typically this involves entering just the IP address of your MythTV backend server.  However, if you're
 not using the default port (6544) you'll need to enter a value in the form: `<backend_ip>:<backend_port>`.  And if your Myth Services setup
-requires Digest Authentication, you need to include this information like so: `"<user>:<password>@<backend_ip>:<backend_port>`.
+requires Digest Authentication, you need to include your login credentials information as follows: `"<user>:<password>@<backend_ip>:<backend_port>`.
 
 <a name="external_video_players"/>
 ###Video Playback Options
