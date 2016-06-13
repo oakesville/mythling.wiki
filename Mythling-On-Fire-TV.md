@@ -6,10 +6,9 @@ Install and run Mythling on Fire TV.
 [Video Playback Options](#user-content-external_video_players)<br/>  
 
 <a name="installation"/>
-###Installation
-Here are your options for installing Mythling on Fire TV.
+###Installation Options
 
-####1. Live App Testing
+####1. From Amazon
 The easiest way.  Preferred for most folks.
   - In your browser:  
     - Go to amazon.com and search for Mythling.
