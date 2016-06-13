@@ -7,13 +7,20 @@ Install and run Mythling on Fire TV.
 
 <a name="installation"/>
 ###Installation
-Until Mythling has been fully tested and submitted as a Fire TV app, it won't be available
-through the regular Amazon.com site.  In the meantime, here are three options for installing
-Mythling on Fire TV.
+Here are your options for installing Mythling on Fire TV.
 
 ####1. Live App Testing
-This is the preferred option as it uses Amazon's real-world production distribution mechanism.
-It requires that you enroll in the Live App Testing group for Mythling.
+The easiest way.  Preferred for most folks.
+  - In your browser:  
+    - Go to amazon.com and search for Mythling.
+    - Click "Get now with 1-Click" (it's free).
+  - On your Fire TV:
+    - Go to Settings > My Account, and select "Sync Amazon Content".  
+    - Then go to Apps Library to download and install Mythling.
+
+####2. Live App Testing
+This gives you access to the beta version of Mythling.
+It requires that you enroll in Amazon's Live App Testing group for the app.
   - To enroll in Live App Testing:  
     - Anyone interested can sign-up for Live App Testing by simply posting a message to the mythling-users
       group asking to be enrolled:  
@@ -25,9 +32,9 @@ It requires that you enroll in the Live App Testing group for Mythling.
     - On Amazon click "Get now with 1-Click".  
     - Then in Fire TV go to Settings > My Account, and select "Sync Amazon Content".  
     - Then go to Apps Library to download and install Mythling.
-    - Have fun!  Feedback through [mythling-users](https://groups.google.com/forum/?hl=en#!forum/mythling-users) is appreciated.
+    - Feedback through [mythling-users](https://groups.google.com/forum/?hl=en#!forum/mythling-users) is appreciated.
 
-####2. Sideload
+####3. Sideload
 Sideloading is more complicated because it requires you to download and install the Android SDK.
   - Download the APK from GitHub:
     - https://github.com/oakesville/mythling/raw/rel-1.2/mythling.apk
@@ -48,7 +55,7 @@ Sideloading is more complicated because it requires you to download and install 
     - Find Mythling and select Launch Application.
     - Have fun!  Feedback through [mythling-users](https://groups.google.com/forum/?hl=en#!forum/mythling-users) is appreciated.
 
-####3. Developer Setup
+####4. Developer Setup
 Use this method if you'd like to debug Mythling on Fire TV.
   - Setup your development environment and follow the steps under Running on Fire TV:   
     - [[Developer Setup]]
@@ -75,7 +82,7 @@ are described below.
 
 ####[VLC](http://www.videolan.org/vlc/index.html)
 VLC is an open source player with excellent codec support and is easy to install since it's available in the Amazon store.
-The only drawback to VLC is that it currently doesn't support bookmarks and seeking/fast-forward is problematic.
+The main drawback to VLC is that it currently doesn't support bookmarks and seeking/fast-forward is problematic.
   - Install VLC from the Amazon Store:
     - From the Fire TV main screen select Search.
     - Using text or voice search find and install VLC.
