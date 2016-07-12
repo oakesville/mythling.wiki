@@ -13,9 +13,9 @@
        (Note: this step is also needed on any mythfrontend boxes where mythling frontend playback is desired).
      - Storage Groups:
        - For video playback you'll need the *Videos* storage group.
-       - For music you need the *Music* storage group.  As long as you have the storage group pointed
+       - For music you must create the *Music* storage group.  As long as you have this storage group pointed
          to the directory that holds your music, you don't need the [MythMusic](https://www.mythtv.org/wiki/MythMusic)
-         plugin to listen to your tunes with Mythling.
+         plugin to listen to music on Mythling.
        - For artwork to display in Mythling you need at least one of the artwork storage
          groups configured (*Coverart*, *Fanart*, *Banners*, *Screenshots*)
        - Create a *Streaming* storage group if you want HLS transcode output directed somewhere other
