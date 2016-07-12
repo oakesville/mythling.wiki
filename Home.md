@@ -36,6 +36,8 @@
    2. Walk through the screenshots in the setup guide.  These are accessible from within the app via the
       Help option, or online at:
       http://oakesville.github.io/mythling/help.html
+   3. If you have a very large collection (> 10,000 items), you may need to increase the Mythling socket read timeout
+      under Settings > System > HTTP > Read Timeout.
 
 <a name="learn_more"/>
 ###Learn More
