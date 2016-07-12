@@ -12,11 +12,12 @@
      - Under General settings make sure your IP address(es) are not set to 127.0.0.1.
        (Note: this step is also needed on any mythfrontend boxes where mythling frontend playback is desired).
      - Storage Groups:
-       - You probably want the *Videos* storage group.  Without it, in order for Mythling to stream videos
-         the following pull request is needed on top of MythTV fixes/0.27: https://github.com/MythTV/mythtv/pull/84
-         (or apply [this patch](content.cpp.patch)).
+       - For video playback you'll need the *Videos* storage group.
+       - For music you need the *Music* storage group.  As long as you have the storage group pointed
+         to the directory that holds your music, you don't even need [MythMusic](https://www.mythtv.org/wiki/MythMusic)
+         installed to listen to your tunes with Mythling.
        - For artwork to display in Mythling you need at least one of the artwork storage
-         groups to be configured (*Coverart*, *Fanart*, *Banners*, *Screenshots*)
+         groups configured (*Coverart*, *Fanart*, *Banners*, *Screenshots*)
        - Create a *Streaming* storage group if you want HLS transcode output directed somewhere other
          than the default (~/.mythtv/tmp/hls).
      - To support the *Record & Transcode* menu option in [[Mythling EPG]]:
