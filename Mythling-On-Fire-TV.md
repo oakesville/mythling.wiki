@@ -2,8 +2,8 @@ Install and run Mythling on Fire TV.
 
 ###Contents
 [Installation](#user-content-installation)<br/>
-[MythTV Connection](#mythtv_connection)<br/>
-[Remote Buttons](#remote_buttons)<br/>
+[MythTV Connection](#user-content-mythtv-connection)<br/>
+[Remote Buttons](#user-content-remote-buttons)<br/>
 [Video Playback Options](#user-content-external_video_players)<br/>  
 
 <a name="installation"/>
@@ -60,14 +60,14 @@ Use this method if you'd like to debug Mythling on Fire TV.
   - Setup your development environment and follow the steps under Running on Fire TV:   
     - [[Developer Setup]]
 
-<a name="mythtv_connection"/>
+<a name="user-content-mythtv-connection"/>
 ###MythTV Connection
 For Fire TV Mythling presents a simplified setup interface.  Under the Connect settings category there's a single text box for
 entering backend host information.  Typically this involves entering just the IP address of your MythTV backend server.  However, if you're
 not using the default port (6544) you'll need to enter a value in the form: `<backend_ip>:<backend_port>`.  And if your Myth Services setup
 requires Digest Authentication, you need to include your login credentials information as follows: `<user>:<password>@<backend_ip>:<backend_port>`.
 
-<a name="remote_buttons"/>
+<a name="user-content-remote-buttons"/>
 ###Remote Buttons
 | Button           | Action                |
 | ---------------- | --------------------- |
