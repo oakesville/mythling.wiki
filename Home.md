@@ -10,7 +10,7 @@
    1. If you build from source, for HLS transcoding you must successfully set<br/>`--enable-libx264`.
    2. Run mythtv-setup on the backend server you want to stream from.
      - Under General settings make sure your IP address(es) are not set to 127.0.0.1.
-       (Note: this step is also needed on any mythfrontend boxes where mythling frontend playback is desired).
+       (Note: this step is also needed on any mythfrontend boxes where frontend playback via Mythling is desired).
      - Storage Groups:
        - For video playback you'll need the *Videos* storage group.
        - For music you must create the *Music* storage group.  As long as you have this storage group pointed
