@@ -25,8 +25,9 @@ It requires that you enroll in Amazon's Live App Testing group for the app.
     - Anyone interested can sign-up for Live App Testing by simply posting a message to the mythling-users
       group asking to be enrolled:  
       https://groups.google.com/forum/?hl=en#!forum/mythling-users  
-    - Note: Unfortunately to receive a Live App Testing invite you must opt in to Amazon Marketplace Communications.
+    - Note: Unfortunately to receive a Live App Testing invite you must opt-in to marketing emails from Amazon.
       To do this, log on to Amazon and go to My Account and click on E-Mail Preferences and Notifications under Message Center.
+      From there, expand Promotional Emails under Email Preferences and enable Amazon Appstore emails.
   - Once you've received the invitation:
     - Click on the link to the Amazon website for your locale.
     - On Amazon click "Get now with 1-Click".  
@@ -69,17 +70,17 @@ requires Digest Authentication, you need to include your login credentials infor
 
 <a name="user-content-remote-buttons"/>
 ###Remote Buttons
-| Button           | Action                |
-| ---------------- | --------------------- |
-| Play/Pause       | Play or pause video   |
-| Rewind           | Ratchet rewind speed  |
-| Fast-Forward     | Ratchet ff speed      |
-| Left             | Skip back 10 seconds  |
-| Right            | Skip ahead 30 seconds |
-| Up               | Skip back 10 minutes  |
-| Down             | Skip ahead 10 minutes |
-| Center-Up-Up     | Turn on Auto-Skip     |
-| Center-Down-Down | Turn off Auto-Skip    |
+| Button             | Action                |
+| ------------------ | --------------------- |
+| Play/Pause         | Play or pause video   |
+| Rewind             | Ratchet rewind speed  |
+| Fast-Forward       | Ratchet ff speed      |
+| Left               | Skip back 10 seconds  |
+| Right              | Skip ahead 30 seconds |
+| Up                 | Skip back 10 minutes  |
+| Down               | Skip ahead 10 minutes |
+| Center-Up-Up       | Toggle Auto-Skip      |
+| Center-Down-Down   | Next Audio Track      |
 
 <a name="external_video_players"/>
 ###Video Playback Options
