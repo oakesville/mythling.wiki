@@ -38,7 +38,7 @@ It requires that you enroll in Amazon's Live App Testing group for the app.
 ####3. Sideload
 Sideloading is more complicated because it requires you to download and install the Android SDK.
   - Download the APK from GitHub:
-    - https://github.com/oakesville/mythling/raw/rel-1.2/mythling.apk
+    - https://github.com/oakesville/mythling/raw/rel-2.1/mythling-release.apk
   - Enable APK Installation in Fire TV:
     - From the Fire TV main screen, select Settings.
     - Go to System > Developer Options.
