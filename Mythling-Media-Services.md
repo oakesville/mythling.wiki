@@ -7,14 +7,14 @@ the way the app uses them, and all sorting/filtering takes place on the server (
 in the database).  Mythling services overlap only a fraction of MythTV services.  
 For example, Mythling services do not provide any transcoding or streaming of content.
 
-###Contents
+### Contents
 [Setup](#user-content-setup)<br/>
 [Video Categorization](#user-content-video_categorization)<br/>
 [Supported Parameters](#user-content-supported_parameters)<br/>
 [Storage Groups](#user-content-storage_groups)<br/> 
 
-<a name="setup"/>
-###Setup
+<a name="setup"></a>
+### Setup
 1. Install Apache with PHP according to the instructions for your distribution.
    - Beyond the basics, the required packages include php-mysqlnd.
    - If you've installed [MythWeb](http://www.mythtv.org/wiki/MythWeb), you already have everything you need.
@@ -35,8 +35,8 @@ For example, Mythling services do not provide any transcoding or streaming of co
      Services switch to Mythling.  In the Credentials section set the Backend Web user and password.
    - Navigate back to the main screen and it'll now use Mythling services for populating its lists. 
 
-<a name="video_categorization"/>
-###Video Categorization
+<a name="video_categorization"></a>
+### Video Categorization
 One of the main UI actions in Mythling is selecting between the available media types
 (Recordings, Live TV, Videos, Movies, and TV Series).  The Recordings list gets its data from
 the MythTV *recorded* db table.  Live TV takes its data from the MythTV downloaded listings
@@ -65,8 +65,8 @@ about the item.  The Base URLs for these links can be specified in the Categorie
 *inetref* value for the item is appended to the base URL to build the link destination.  A Custom Base URL
 can also be designated, to which the URL-encoded item title is appended as an alternate link.
 
-<a name="supported_parameters"/>
-###Supported Parameters
+<a name="supported_parameters"></a>
+### Supported Parameters
 In case you'd like to access the Mythling services directly, or you just want a better understanding of how
 they work, here's a complete list of supported parameters with their possible values.  These can be appended
 to the URL query string for an HTTP GET request.  The return format is always JSON.
@@ -103,8 +103,8 @@ Here's an example URL to list movies sorted by date, categorized using directori
 and displaying artwork from the Coverart storage group:   
 `http://192.168.0.69/mythling/media.php?type=movies&sort=title&movieDirs=Horror%2CPre-Code&tvSeriesDirs=TV+Shows&videoExcludeDirs=Home+Movies&artworkStorageGroup=Coverart`
 
-<a name="storage_groups"/>
-###Storage Groups
+<a name="storage_groups"></a>
+### Storage Groups
 Information about using MythVideo with Storage Groups:   
 http://www.mythtv.org/wiki/MythVideo#Storage_Groups   
 Mythling Video storage group options:   
