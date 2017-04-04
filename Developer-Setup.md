@@ -75,7 +75,7 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 ### Running on Fire TV
 1. Connect through ADB to your Fire TV device:
    - Follow these instructions from Amazon:  
-     https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb
+     https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-to-fire-tv-device
         
 2. Install through Eclipse:
    - Follow Amazon's instructions under Installing and Running Your App (Eclipse):
