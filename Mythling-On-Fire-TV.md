@@ -6,7 +6,7 @@ Install and run Mythling on Fire TV.
 [Remote Buttons](#user-content-remote-buttons)<br/>
 [Video Playback Options](#user-content-external_video_players)<br/>  
 
-<a name="installation"/>
+<a name="installation"></a>
 ### Installation Options
 
 #### 1. From Amazon
@@ -61,14 +61,14 @@ Use this method if you'd like to debug Mythling on Fire TV.
   - Setup your development environment and follow the steps under Running on Fire TV:   
     - [[Developer Setup]]
 
-<a name="user-content-mythtv-connection"/>
+<a name="user-content-mythtv-connection"></a>
 ### MythTV Connection
 For Fire TV Mythling presents a simplified setup interface.  Under the Connect settings category there's a single text box for
 entering backend host information.  Typically this involves entering just the IP address of your MythTV backend server.  However, if you're
 not using the default port (6544) you'll need to enter a value in the form: `<backend_ip>:<backend_port>`.  And if your Myth Services setup
 requires Digest Authentication, you need to include your login credentials information as follows: `<user>:<password>@<backend_ip>:<backend_port>`.
 
-<a name="user-content-remote-buttons"/>
+<a name="user-content-remote-buttons"></a>
 ### Remote Buttons
 | Button             | Action                |
 | ------------------ | --------------------- |
@@ -82,7 +82,7 @@ requires Digest Authentication, you need to include your login credentials infor
 | Center-Up-Up       | Toggle Auto-Skip      |
 | Center-Down-Down   | Next Audio Track      |
 
-<a name="external_video_players"/>
+<a name="external_video_players"></a>
 ### Video Playback Options
 Mythling's built-in video playback can be set to use LibVLC or the standard Fire TV media player.
 By default mpg and ts files are streamed raw, and the built-in LibVLC video player is used.
