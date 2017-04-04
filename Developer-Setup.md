@@ -1,12 +1,12 @@
 Build Mythling from GitHub-hosted source, and run this local build on your device.
 
-###Contents
+### Contents
 [IDE Setup](#user-content-ide_setup)<br/>
 [Build and Run](#user-content-build_and_run)<br/>
 [Running on Fire TV](#user-content-running_on_fire_tv)<br/>
 
-<a name="ide_setup"/>
-###IDE Setup
+<a name="ide_setup"></a>
+### IDE Setup
 1. You can use either [Eclipse](http://www.eclipse.org) with the 
    Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html),
    or [Android Studio](http://developer.android.com/tools/studio/index.html).
@@ -24,8 +24,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
    - Android Studio:
        - From the menu: VCS > Checkout from Version Control > GitHub. 
 
-<a name="build_and_run"/>
-###Build and Run
+<a name="build_and_run"></a>
+### Build and Run
 1. Build the project.
    - LibVLC
        - Mythling uses LibVLC native libraries for the built-in video player, and these are not included
@@ -71,8 +71,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
      code and evaluate variables.  A good place to start with a breakpoint is in
      MainActivity.refresh().  
      
-<a name="running_on_fire_tv"/>
-###Running on Fire TV
+<a name="running_on_fire_tv"></a>
+### Running on Fire TV
 1. Connect through ADB to your Fire TV device:
    - Follow these instructions from Amazon:  
      https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb
