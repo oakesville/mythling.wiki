@@ -48,7 +48,7 @@ Sideloading is more complicated because it requires you to download and install 
     - Install the Android SDK:  
       https://developer.android.com/sdk/installing/index.html
     - Follow Amazon's instructions for connecting through ADB:  
-      https://developer.amazon.com/appsandservices/solutions/devices/fire-tv/docs/connecting-adb
+      https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-to-fire-tv-device
     - Follow these instructions under Installing Your App (Command Line):  
       https://developer.amazon.com/appsandservices/solutions/devices/fire-tv/docs/installing-and-running-your-app#Installing%20Your%20App%20%28Command%20Line%29
   - Run Mythling on Fire TV:
