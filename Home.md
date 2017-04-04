@@ -1,12 +1,12 @@
-##Setup Guide
+## Setup Guide
 
 [MythTV Setup](#user-content-mythtv_setup)<br/>
 [Mythling Setup](#user-content-mythling_setup)<br/>
 [Learn More](#user-content-learn_more)<br/>  
 
-<a name="mythtv_setup"/>
-###MythTV Setup
-####Install & Configure MythTV 0.27 or 0.28
+<a name="mythtv_setup"></a>
+### MythTV Setup
+#### Install & Configure MythTV 0.27 or 0.28
    1. If you build from source and you want HLS transcoding you must successfully set<br/>`--enable-libx264`.<br/>
       However, HLS transcoding is not needed unless you want to conserve data.
    2. Run mythtv-setup on the backend server you want to stream from.
@@ -29,9 +29,9 @@
    4. To play music on a frontend using Mythling, enable [Frontend Control Socket](http://www.mythtv.org/wiki/Frontend_control_socket):
      - Run mythfrontend and under General Setup options, check "Enable Network Remote Control Interface".
         
-<a name="mythling_setup"/>
-###Mythling Setup
-####Install & Configure Mythling
+<a name="mythling_setup"></a>
+### Mythling Setup
+#### Install & Configure Mythling
    1. Download Mythling from the Play Store:<br/>
       https://play.google.com/store/apps/details?id=com.oakesville.mythling
    2. Walk through the screenshots in the setup guide.  These are accessible from within the app via the
@@ -40,7 +40,7 @@
    3. If you have a very large collection (> 10,000 items), you may need to increase the Mythling socket read timeout
       under Settings > System > HTTP > Read Timeout.
 
-<a name="learn_more"/>
-###Learn More
+<a name="learn_more"></a>
+### Learn More
    http://oakesville.github.io/mythling
       
