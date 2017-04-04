@@ -1,21 +1,21 @@
 When you're ready to access MythTV content from outside your home network,
 you can set up external access according to the steps outlined here.
 
-###Contents
+### Contents
 [Security](#user-content-security)<br/>
 [Apache HTTP Proxy](#user-content-apache_http_proxy)<br/>
 [SSH Tunneling](#user-content-ssh_tunneling)<br/>
 [Dynamic IP Retrieval](#user-content-dynamic_ip_retrieval)<br/>
 [Disclaimer](#user-content-disclaimer)<br/> 
 
-<a name="security"/>
-###Security
+<a name="security"></a>
+### Security
 It goes without saying that security is paramount when exposing media
 services to the outside world.  You'll want to set up access controls before
 opening any holes in your firewall.
 
-<a name="apache_http_proxy"/>
-###Apache HTTP Proxy
+<a name="apache_http_proxy"></a>
+### Apache HTTP Proxy
 The preferred method for securing access to backend services is to set up
 [digest authentication](http://en.wikipedia.org/wiki/Digest_access_authentication)
 on an Apache web server and then configure proxying for
@@ -100,8 +100,8 @@ The steps for setting up digest authentication and proxying are as follows:
    forwards traffic to your backend server.  The procedure for this should be
    spelled out in your router's documentation.     
 
-<a name="ssh_tunneling"/>
-###SSH Tunneling
+<a name="ssh_tunneling"></a>
+### SSH Tunneling
 SSH Tunneling is another option for allowing Mythling to connect to the 
 service endpoints from outside your firewall.  The main reason to consider
 SSH tunneling would be if you don't have Apache installed.  The steps for
@@ -140,8 +140,8 @@ to be directed to your backend server.[*](#user-content-disclaimer)
    preferences enter localhost as the External Backend, and under Connections enter
    the Web Port configured for this new SSH tunneling connection.
 
-<a name="dynamic_ip_retrieval"/>
-###Dynamic IP Retrieval
+<a name="dynamic_ip_retrieval"></a>
+### Dynamic IP Retrieval
 If your ISP gives you a dynamically-assigned IP address, you may find that this
 changes frequently enough to interfere with you ability to stream content externally.
 When your IP has been changed and you're outside your network there's usually
@@ -210,7 +210,7 @@ IP address assigned by your ISP.  Here's a wget request against the above servle
 wget http://server:port/ip?update=true
 ``` 
 
-####Disclaimer
+#### Disclaimer
 [*](#user-content-disclaimer) Use caution
 when configuring Apache and allowing public Internet traffic 
 through your router/firewall.  The examples posted here are for illustration only.
