@@ -10,8 +10,8 @@ Build Mythling from GitHub-hosted source, and run this local build on your devic
 1. You can use either [Eclipse](http://www.eclipse.org) with the 
    Android [ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html),
    or [Android Studio](http://developer.android.com/tools/studio/index.html).
-   - Mythling specifies a compilation target SDK of `android-19`, so to compile
-     you'll need to install at least Android 4.4.2 (which can be done through the 
+   - Mythling specifies a compilation target SDK of `android-21`, so to compile
+     you'll need to install at least Android 5.0 (which can be done through the 
      [Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html)).
 
 2. Get the source code.
