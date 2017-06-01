@@ -36,7 +36,7 @@ It requires that you enroll in Amazon's Live App Testing group for the app.
     - Feedback through [mythling-users](https://groups.google.com/forum/?hl=en#!forum/mythling-users) is appreciated.
 
 #### 3. Sideload
-Sideloading is more complicated because it requires you to download and install the Android SDK.  Also, you must go "Manage Installed Applications" to launch Mythling.
+Sideloading is more complicated because it requires you to download and install the Android SDK.  Also, you must go through "Manage Installed Applications" to launch Mythling.
   - Download the APK from GitHub:
     - https://github.com/oakesville/mythling/raw/master/raw/rel-2.1/mythling-release.apk
   - Enable APK Installation in Fire TV:
