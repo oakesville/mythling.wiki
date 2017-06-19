@@ -88,5 +88,3 @@ Mythling's built-in video playback can be set to use LibVLC or the standard Fire
 By default mpg and ts files are streamed raw, and the built-in LibVLC video player is used.
 To override these defaults (for example: to transcode to HLS, or to use an external app for playback),
 check the "Always Prompt for Playback Options" box under Basic Setup preferences.
-
-  - **Note:** While MPEG-2 playback works fine on a regular Fire TV box, users have reported performance issues on Fire TV Stick.
