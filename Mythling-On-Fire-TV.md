@@ -90,25 +90,3 @@ To override these defaults (for example: to transcode to HLS, or to use an exter
 check the "Always Prompt for Playback Options" box under Basic Setup preferences.
 
   - **Note:** While MPEG-2 playback works fine on a regular Fire TV box, users have reported performance issues on Fire TV Stick.
-
-In Mythling 2.0 one of the built-in players is usually the best option since they generally support seeking,
-skipping and saving current position on exit.  However, you can also use an external player, and a couple of these
-are described below.
-
-#### [VLC](http://www.videolan.org/vlc/index.html)
-VLC is an open source player with excellent codec support and is easy to install since it's available in the Amazon store.
-The main drawback to VLC is that it currently doesn't support bookmarks and seeking/fast-forward is problematic.
-  - Install VLC from the Amazon Store:
-    - From the Fire TV main screen select Search.
-    - Using text or voice search find and install VLC.
-     
-#### [Kodi](http://kodi.tv/)
-Kodi is a very powerful open-source media center that comes with a slick but complicated user interface.  It's not available
-through the Amazon store, so its APK must be installed through sideloading.  Kodi does support bookmarks, and seeking is pretty solid.
-Annoyances with Kodi include nonstandard back button handling button so that quitting playback requires five button presses.  Also,
-Kodi's APK is very large (about 4 times the size of VLC's), so it takes up a lot of real estate.
-  - Download the Kodi APK for Android ARM CPUs:
-    - http://kodi.tv/download/
-  - Install Kodi through Sideloading:
-    - http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Fire_TV
-    
