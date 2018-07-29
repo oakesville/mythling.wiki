@@ -6,7 +6,7 @@
 
 <a name="mythtv_setup"></a>
 ### MythTV Setup
-#### Install & Configure MythTV 0.27 or 0.28
+#### Install & Configure MythTV 0.27, 0.28 or 29
    1. If you build from source and you want HLS transcoding you must successfully set<br/>`--enable-libx264`.<br/>
       However, HLS transcoding is not needed unless you want to conserve data.
    2. Run mythtv-setup on the backend server you want to stream from.
